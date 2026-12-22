@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elegibilidad de créditos 2026</title>
+<meta name="claude:search" content="Herramienta bilingüe de entrevista para revisar la elegibilidad preliminar de créditos tributarios federales del año fiscal 2026. Muestra EITC, Child Tax Credit, cuidado de dependientes, educación, adopción, Saver's Credit y Premium Tax Credit con su base legal. Bilingual tax credit eligibility checker.">
+<style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1b2230;--mut:#5a6272;--line:#d9d9d2;--navy:#1F3864;--gold:#B08D57;--head:#1F3864;--ok:#2e6b3f;--warn:#8a6100;--no:#a33328}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b202a;--ink:#e8eaf0;--mut:#a4abba;--line:#333a47;--head:#c9d6f5;--ok:#86cf97;--warn:#e6b84f;--no:#f09a90}}
+:root[data-theme=dark]{--bg:#12151c;--card:#1b202a;--ink:#e8eaf0;--mut:#a4abba;--line:#333a47;--head:#c9d6f5;--ok:#86cf97;--warn:#e6b84f;--no:#f09a90}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Calibri,"Segoe UI",system-ui,sans-serif}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:14px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+h1{font-size:20px;margin:0}header p{margin:2px 0 0;font-size:13px;opacity:.85}
+button{font:inherit;cursor:pointer;background:var(--gold);color:#14181f;border:0;border-radius:6px;padding:7px 12px}button.ghost{background:none;border:1px solid var(--line);color:var(--mut);margin-top:8px}
+a.btn{font:inherit;background:var(--gold);color:#14181f;border-radius:6px;padding:7px 12px;text-decoration:none}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:1180px;margin:auto;padding:14px;display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+h2{font-size:16px;color:var(--head);margin:0 0 8px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:0 12px}
+summary{cursor:pointer;padding:11px 0;font-weight:700;color:var(--head)}details[open]{padding-bottom:12px}
+.why{font-size:13px;margin:8px 0 0;color:var(--mut)}label[hidden],details[hidden]{display:none}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+label{display:flex;flex-direction:column;justify-content:space-between;gap:4px;font-size:13px;color:var(--mut)}
+input,select,textarea{font:inherit;width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 10px}legend{font-weight:700}
+.card{border-left:5px solid var(--line)}.card.yes{border-left-color:var(--ok)}.card.review,.card.missing{border-left-color:var(--warn)}.card.no{border-left-color:var(--no)}
+.badge{float:right;font-size:12px;border:1px solid currentColor;border-radius:20px;padding:1px 9px;color:var(--mut)}.yes .badge{color:var(--ok)}.review .badge,.missing .badge{color:var(--warn)}.no .badge{color:var(--no)}
+.sum{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-left:16px}
+h4{margin:10px 0 3px;font-size:13px;color:var(--head)}ul{margin:0;padding-left:18px}a{color:var(--head);overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin-top:8px}td{border-bottom:1px solid var(--line);padding:4px 0}td.v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.disc{max-width:1152px;margin:12px auto 0;padding:8px 12px;border:1px solid var(--warn);border-radius:8px;font-size:12px;color:var(--mut)}@media(max-width:1180px){.disc{margin:12px 14px 0}}#out{height:220px;margin-bottom:10px}footer{max-width:1180px;margin:auto;padding:0 14px 24px;font-size:12px;color:var(--mut)}
+</style></head><body>
+<header><div><h1 data-es="Elegibilidad de créditos tributarios" data-en="Tax credit eligibility"></h1><p data-es="Precision Tax &amp; Bookkeeping · Año fiscal 2026 (se declara en 2027)" data-en="Precision Tax &amp; Bookkeeping · Tax year 2026 (filed in 2027)"></p></div>
+<div class="bar"><a class="btn" href="/" data-es="Ir a scoremotive" data-en="Go to scoremotive"></a><button id="lang" type="button"></button><button id="copy" type="button" data-es="Copiar resumen" data-en="Copy summary"></button><button id="clear" type="button" data-es="Nuevo cliente" data-en="New client"></button></div></header>
+<p class="disc" data-es="Descargo de responsabilidad: estimación orientativa para uso del preparador. No es asesoría fiscal, legal ni migratoria, ni una determinación oficial de elegibilidad o de estatus. Los montos son aproximados y pueden cambiar; algunas fuentes de 2026 siguen en borrador. Verifica en las fuentes oficiales antes de presentar. Herramienta no afiliada ni aprobada por el IRS. Para temas migratorios, remite al cliente a un abogado de inmigración." data-en="Disclaimer: preliminary estimate for preparer use. It is not tax, legal or immigration advice, nor an official determination of eligibility or status. Amounts are approximate and may change; some 2026 sources are still drafts. Verify with official sources before filing. This tool is not affiliated with or endorsed by the IRS. Refer immigration questions to an immigration attorney."></p>
+<main><section><h2 data-es="Entrevista" data-en="Interview"></h2><div id="form"></div></section>
+<section><h2 data-es="Resultados" data-en="Results"></h2><textarea id="out" hidden readonly aria-label="Resumen / Summary"></textarea><div id="results" aria-live="polite"></div></section></main>
+<footer><p data-es="Herramienta de apoyo para el preparador. No sustituye el Form 8867 ni la diligencia debida (IRC §6695(g): $665 por cada falta en declaraciones presentadas en 2027), ni revisar las instrucciones finales. La regla de estatus es final (T.D. 10064), pero Schedule 3-A y otras fuentes de 2026 eran borradores. No pide nombres ni números de identificación y no guarda lo que escribes." data-en="Preparer support tool. It does not replace Form 8867 or due diligence (IRC §6695(g): $665 per failure on returns filed in 2027), or checking final instructions. The status rule is final (T.D. 10064), but Schedule 3-A and other 2026 sources were drafts. It asks for no names or ID numbers and does not save what you type."></p></footer>
+<script>
+/* Reglas año fiscal 2026. Cada texto es [es, en]. */
+const EITC={0:{eia:8680,max:664,s:[10860,19540],j:[18140,26820]},1:{eia:13020,max:4427,s:[23890,51593],j:[31160,58863]},2:{eia:18290,max:7316,s:[23890,58629],j:[31160,65899]},3:{eia:18290,max:8231,s:[23890,62974],j:[31160,70244]}};
+const SAVER={mfj:[48500,52500,80500],hoh:[36375,39375,60375],other:[24250,26250,40250]};
+const FPL={c:[15650,5500],ak:[19550,6880],hi:[17990,6330]};
+const num=v=>v===''||v==null?null:Number(v);
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const KIN=['child','sibling','descendant'];
+function pct21(agi,j){let p=50;if(agi>15000)p=Math.max(35,50-Math.ceil((agi-15000)/2000));const t=j?150000:75000,st=j?4000:2000;if(agi>t)p=Math.max(20,35-Math.ceil((agi-t)/st));return p;}
+function figure(p){const pts=[[133,3.14],[150,4.19],[200,6.6],[250,8.44],[300,9.96]];if(p<133)return 2.1;if(p>=300)return 9.96;for(let i=0;i<4;i++){const[a,x]=pts[i],[b,y]=pts[i+1];if(p<b)return x+(y-x)*(p-a)/(b-a);}}
+
+function Res(id){return{id,verify:[],fail:[],review:[],missing:[],notes:[],tips:[],amounts:[],docs:[],law:[]};}
+function done(r){r.status=r.fail.length?'no':r.missing.length?'missing':r.review.length?'review':'yes';if(r.status==='no'||r.status==='missing')r.amounts=[];return r;}
+function need(r,v,es,en){if(v===''||v==null){r.missing.push([es,en]);return false;}return true;}
+function ask(r,v,bad,fes,fen,qes,qen){if(!need(r,v,qes,qen))return;if(v===bad)r.fail.push([fes,fen]);}
+
+/* Personas: pruebas de dependencia (IRC §152). `ask` = preguntas que aplican a este caso. */
+const QCREL=['child','foster','sibling','descendant'];
+function analyze(d,s){
+  const ask=new Set(['rel','age','status','months']),miss=[],why=[];
+  const P={ask,why,eitc:false,qc:false,qr:false,nc:false,kept:false,dependent:false,lost:false,onlyGross:false};
+  const Q=k=>{ask.add(k);const v=d[k];if(v===''||v==null)miss.push(k);return v||'';};
+  const age=num(d.age);Q('rel');Q('age');Q('status');Q('months');Q('tin');
+  if(d.rel==='child')Q('custody');
+  const nc=d.rel==='child'&&d.custody==='noncustodial8332',cust=d.rel==='child'&&d.custody==='custodial8332';
+  const end=()=>{P.missing=miss.length>0;return P;};
+  if(!d.rel||age==null||!d.months)return end();
+  if(s.careAny==='y'&&age>=13&&d.months==='more')Q('disabled');
+  let ageOK=false;
+  if(QCREL.includes(d.rel)){
+    const dis=age>=19?Q('disabled'):d.disabled;
+    if(age<19||dis==='y')ageOK=true;else if(age<24)ageOK=Q('student')==='y';
+    if(ageOK&&dis!=='y'){const tp=num(s.age),sp=s.fs==='mfj'?num(s.spAge):null;
+      if(tp==null)miss.push('tpAge');else if(!(age<tp||(sp!=null&&age<sp))){ageOK=false;why.push(['No es menor que el contribuyente (ni que su cónyuge).','Not younger than the taxpayer (or spouse).']);}}
+    if(!ageOK)why.push(['No cumple la edad de hijo calificado.','Fails the qualifying child age test.']);
+  }
+  const res=d.months==='more'||nc;
+  if(ageOK&&res){
+    const joint=Q('joint');
+    if(joint==='n'){
+      if(d.months==='more'){Q('usHome');P.eitc=true;}
+      const other=Q('tiebreak');if(other==='y'&&Q('tiewin')==='n'){P.lost=true;P.eitc=false;why.push(['Pierde las reglas de desempate frente a otra persona.','Loses the tie-breaker to another person.']);return end();}
+      if(!nc){const sup=Q('support');if(sup==='n')P.qc=true;else if(sup==='y')why.push(['Cubrió más de la mitad de su propia manutención.','Provided over half of own support.']);}
+    }else if(joint==='y')why.push(['Declara en conjunto.','Files a joint return.']);
+    if(QCREL.includes(d.rel)&&!nc&&hohActive(s))Q('married');
+  }else if(QCREL.includes(d.rel)&&ageOK)why.push(['No vivió con el contribuyente más de medio año.','Did not live with the taxpayer more than half the year.']);
+  const statusOK=d.status==='us'||d.status==='camx';
+  if(cust){P.kept=P.qc;why.push(['El custodio liberó el reclamo (Form 8332): conserva HOH, EITC y cuidado; no CTC/ODC.','Custodial parent released the claim (Form 8332): keeps HOH, EITC and care; no CTC/ODC.']);return end();}
+  if(nc){
+    const ps=Q('psupport'),joint=Q('joint');let g=true;if(!ageOK)g=Q('gross')==='y';
+    P.nc=ps==='y'&&joint==='n'&&g&&statusOK;P.dependent=P.nc;return end();
+  }
+  if(!P.qc){
+    let relOK=true;
+    if(d.rel==='other')relOK=Q('allyear')==='y';
+    const oth=Q('qcOther'),gr=Q('gross'),sup=Q('qrSupport'),joint=Q('joint');
+    if(!relOK&&d.allyear)why.push(['Sin parentesco listado debe vivir todo el año en el hogar.','Without a listed relationship, must live in the home all year.']);
+    if(oth==='y')why.push(['Es hijo calificado de otro contribuyente.','Is another taxpayer\'s qualifying child.']);
+    if(gr==='n')why.push(['Ingreso bruto de $5,300 o más.','Gross income of $5,300 or more.']);
+    if(sup==='no')why.push(['El contribuyente no dio más de la mitad de la manutención.','Taxpayer did not provide over half the support.']);
+    const base=relOK&&oth==='n'&&joint==='n'&&(sup==='tp'||sup==='msa');
+    P.qr=base&&gr==='y';P.onlyGross=base&&gr==='n';
+    P.msa=P.qr&&sup==='msa';
+  }
+  if(!statusOK&&d.status)why.push(['No es ciudadano, nacional ni residente de EE. UU., Canadá o México.','Not a US citizen, national or resident of the US, Canada or Mexico.']);
+  if(s.isDep==='y')why.push(['El contribuyente es dependiente de otro: no puede reclamar dependientes.','Taxpayer is someone else\'s dependent: cannot claim dependents.']);
+  P.dependent=(P.qc||P.qr)&&statusOK&&s.isDep!=='y';
+  return end();
+}
+const P_=(r,i)=>['Persona '+(i+1)+': '+r[0],'Person '+(i+1)+': '+r[1]];
+const incomplete=(r,i)=>r.missing.push(['Completa las preguntas de la persona '+(i+1),'Complete the questions for person '+(i+1)]);
+
+function dependents(s){
+  if(!s.deps.length)return null;
+  const r=Res('dep');
+  r.law=[['IRC §152','https://www.law.cornell.edu/uscode/text/26/152'],['Pub. 501','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32 (§152(d), $5,300)','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
+  r.docs=[['Prueba de parentesco (actas)','Proof of relationship (certificates)'],['Prueba de residencia','Proof of residency'],['Cálculo de manutención (hoja de la Pub. 501)','Support worksheet (Pub. 501)'],['Form 2120 si hay manutención múltiple; Form 8332 si aplica','Form 2120 for multiple support; Form 8332 if applicable']];
+  let any=false;
+  s.deps.forEach((d,i)=>{const p=analyze(d,s);
+    if(p.missing)return incomplete(r,i);
+    const kind=p.nc?['dependiente como padre no custodio','dependent as noncustodial parent']:p.dependent&&p.qc?['dependiente: hijo calificado','dependent: qualifying child']:p.dependent?['dependiente: pariente calificado','dependent: qualifying relative']:['NO es dependiente del contribuyente','NOT the taxpayer\'s dependent'];
+    if(p.dependent)any=true;
+    r.notes.push(P_(kind,i));p.why.forEach(w=>r.notes.push(P_(w,i)));
+    if(p.msa)r.review.push(P_(['manutención múltiple: se requiere aporte mayor al 10% y declaraciones firmadas (Form 2120).','multiple support: over 10% contribution and signed statements required (Form 2120).'],i));
+  });
+  if(!any&&!r.missing.length)r.fail.push(['Ninguna persona es dependiente.','No person is a dependent.']);
+  r.tips.push(['Los ingresos brutos incluyen lo ganado fuera de EE. UU. que sea gravable; para discapacitados hay una excepción de taller protegido (§152(d)(4)).','Gross income is total taxable income; there is a sheltered workshop exception for disabled persons (§152(d)(4)).']);
+  return done(r);
+}
+
+/* Cabeza de familia: solo se activa si se eligió HOH o si un soltero/MFS tiene personas a cargo. */
+const hohActive=s=>s.fs==='hoh'||((s.fs==='single'||s.fs==='mfs')&&s.deps.length>0);
+function hohAnalyze(s){
+  const ask=new Set(['mar','cost']),r=Res('hoh'),people=s.deps.map(d=>({d,p:analyze(d,s),ask:new Set()}));
+  const Q=(k,es,en)=>{ask.add(k);need(r,s[k],es,en);return s[k];};
+  r.law=[['IRC §2(b)','https://www.law.cornell.edu/uscode/text/26/2'],['IRC §7703(b)','https://www.law.cornell.edu/uscode/text/26/7703'],['Pub. 501, Table 4','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
+  r.docs=[['Recibos de renta o hipoteca, servicios y comida del hogar','Rent or mortgage, utility and food receipts'],['Prueba de residencia de la persona calificada','Proof of residency of the qualifying person'],['Decreto de divorcio o separación','Divorce or separation decree'],['Form 8867','Form 8867']];
+  const mar=Q('mar','Situación marital al 31/12','Marital situation on 12/31');
+  need(r,s.nra,'¿Extranjero no residente en 2026?','Nonresident alien in 2026?');
+  if(s.nra==='y')r.fail.push(['Un extranjero no residente no puede usar HOH.','A nonresident alien cannot use HOH.']);
+  if(mar==='married')r.fail.push(['Casado y conviviendo: no puede usar HOH.','Married and living together: cannot use HOH.']);
+  const sep=mar==='sep';
+  if(sep){const six=Q('sp6','¿El cónyuge vivió en el hogar en los últimos 6 meses?','Did the spouse live in the home in the last 6 months?');
+    if(six==='y')r.fail.push(['El cónyuge vivió en el hogar en los últimos 6 meses.','The spouse lived in the home during the last 6 months.']);}
+  let found=false,parentApart=false;
+  people.forEach((x,i)=>{const{d,p}=x,A=k=>{x.ask.add(k);if(!d[k])incomplete(r,i);return d[k];};
+    if(!d.rel||!d.months)return incomplete(r,i);
+    const apart=d.rel==='parent'&&d.months==='less';
+    if(p.missing)return incomplete(r,i);
+    if(p.nc){r.notes.push(P_(['el Form 8332 permite reclamarlo como dependiente, pero no transfiere HOH: el padre no custodio no puede usar HOH por este hijo.','Form 8332 allows claiming the dependent but does not transfer HOH: the noncustodial parent cannot use HOH for this child.'],i));return;}
+    if(p.lost||p.msa)return;
+    let ok=false;
+    const child=(p.qc||p.kept)&&d.months==='more';
+    if(sep){ok=['child','foster'].includes(d.rel)&&d.months==='more'&&(p.dependent||p.kept);}
+    else if(child){ok=d.married!=='y'||p.dependent;}
+    else if(p.dependent&&p.qr){
+      if(apart){parentApart=true;ok=A('parentHome')==='y';}
+      else ok=d.months==='more'&&d.rel!=='other';
+    }
+    if(ok){found=true;r.notes.push(P_(['califica al contribuyente para HOH.','qualifies the taxpayer for HOH.'],i));}
+  });
+  const cost=Q('cost','¿Pagó más de la mitad del costo del hogar?','Paid over half the cost of the home?');
+  if(cost==='n'&&!parentApart)r.fail.push(['No pagó más de la mitad del costo del hogar.','Did not pay over half the cost of the home.']);
+  if(!found&&!r.missing.length)r.fail.push(sep?['Casado viviendo aparte: se requiere un hijo, hijastro o hijo de crianza que viva con él más de medio año y que pueda reclamar (§7703(b)). Hermanos, nietos o padres no sirven.','Married living apart: requires a child, stepchild or foster child living with the taxpayer over half the year and claimable (§7703(b)). Siblings, grandchildren or parents do not count.']:['Ninguna persona es calificada para HOH.','No person qualifies for HOH.']);
+  if(s.isDep==='y')r.review.push(['El contribuyente puede ser reclamado por otro: revisa HOH con cuidado.','Taxpayer can be claimed by another: review HOH carefully.']);
+  if(!r.fail.length&&!r.missing.length){
+    r.amounts=[[['Deducción estándar HOH 2026','2026 HOH standard deduction'],'$24,150'],[['Comparación: soltero o MFS','Compare: single or MFS'],'$16,100']];
+    if(s.fs!=='hoh')r.review.push(['Parece calificar para HOH: cambia el estado civil a HOH para recalcular los créditos.','Appears to qualify for HOH: change filing status to HOH to recalculate the credits.']);
+  }
+  r.notes.push(['Solo un contribuyente puede usar HOH por la misma persona. El costo del hogar no incluye ropa, educación, médico ni transporte.','Only one taxpayer can use HOH for the same person. Home costs exclude clothing, education, medical and transportation.']);
+  prior(r,s);
+  return{result:done(r),ask,people};
+}
+
+function derive(s){
+  const agi=num(s.agi),ei=num(s.earned);
+  const tpSSN=s.tin==='ssn'&&(s.fs!=='mfj'||s.spTin==='ssn');
+  const anySSN=s.tin==='ssn'||(s.fs==='mfj'&&s.spTin==='ssn');
+  const allTin=s.tin!=='none'&&s.tin&&(s.fs!=='mfj'||(s.spTin&&s.spTin!=='none'));
+  return{agi,ei,tpSSN,anySSN,allTin,joint:s.fs==='mfj',
+    tpTin:anySSN&&allTin?'ssnOne':(allTin?'tin':'none')};
+}
+
+function common(r,s){
+  need(r,s.fs,'Estado civil tributario','Filing status');
+  need(r,s.agi,'AGI','AGI');
+}
+function resident(r,s){
+  if(!need(r,s.nra,'¿Extranjero no residente en algún momento de 2026?','Nonresident alien at any time in 2026?'))return;
+  if(s.nra==='y')r.fail.push(['Extranjero no residente (salvo elección válida para tratarse como residente en MFJ; en ese caso responde "No").','Nonresident alien (unless a valid election to be treated as resident on MFJ; if so answer "No").']);
+}
+const ST=[['cit',['Ciudadano de EE. UU.','US citizen'],'q',['Pasaporte, acta de nacimiento o certificado de naturalización','Passport, birth certificate or naturalization certificate']],
+['national',['Nacional de EE. UU. (no ciudadano)','US national (noncitizen)'],'q',['Pasaporte de EE. UU. con anotación de nacional','US passport with national endorsement']],
+['lpr',['(b)(1) Residente permanente (green card, incluso condicional)','(b)(1) Lawful permanent resident (incl. conditional)'],'q',['Form I-551 (green card)','Form I-551 (green card)']],
+['asylee',['(b)(2) Asilo CONCEDIDO (§208)','(b)(2) Asylum GRANTED (§208)'],'q',['Carta u orden que concede el asilo; I-94','Asylum grant letter or order; I-94']],
+['refugee',['(b)(3) Refugiado admitido (§207)','(b)(3) Refugee admitted (§207)'],'q',['I-94 de admisión como refugiado','I-94 showing refugee admission']],
+['parole1',['(b)(4) Parole (§212(d)(5)) por 1 año o más, vigente al presentar','(b)(4) Parole (§212(d)(5)) for at least 1 year, current when filing'],'q',['I-94 o documento de parole con fechas','I-94 or parole document with dates']],
+['withhold',['(b)(5) Deportación o remoción suspendida (withholding, §243(h) o §241(b)(3))','(b)(5) Withholding of deportation or removal'],'q',['Orden del juez de inmigración','Immigration judge order']],
+['cond',['(b)(6) Entrada condicional (ley anterior al 1 de abril de 1980)','(b)(6) Conditional entry (pre-April 1, 1980 law)'],'q',['I-94 o documento de entrada condicional','I-94 or conditional entry document']],
+['cuhait',['(b)(7) Entrante cubano o haitiano (Ley de 1980, §501(e))','(b)(7) Cuban or Haitian entrant'],'q',['I-94 y documentos que acrediten la condición de entrante','I-94 and proof of entrant status']],
+['cofa',['(b)(8) Compact of Free Association (Micronesia, Islas Marshall, Palaos)','(b)(8) Compact of Free Association resident'],'q',['Pasaporte del país del Compact e I-94','Compact country passport and I-94']],
+['bat1',['(c)(1) Víctima de maltrato o crueldad extrema (cónyuge o padre)','(c)(1) Battered or subjected to extreme cruelty'],'b',['Aviso I-797 de petición aprobada o prima facie','I-797 approval or prima facie notice']],
+['bat2',['(c)(2) Padre o madre de un hijo maltratado','(c)(2) Parent of a battered child'],'b',['Aviso I-797 de petición aprobada o prima facie','I-797 approval or prima facie notice']],
+['bat3',['(c)(3) Hijo que vive con un padre o madre maltratado','(c)(3) Child living with a battered parent'],'b',['Aviso I-797 de la petición','I-797 notice for the petition']],
+['tvisa',['(c)(4) Visa T concedida, o solicitud pendiente con caso prima facie (trata)','(c)(4) T status granted, or pending prima facie application'],'q',['I-797 de aprobación o determinación prima facie','I-797 approval or prima facie determination']],
+['trata',['Víctima certificada de trata severa sin visa T (22 U.S.C. §7105): confirmar','Certified severe trafficking victim without T visa (22 U.S.C. §7105): confirm'],'r',['Carta de elegibilidad de HHS (OTIP)','HHS (OTIP) eligibility letter']],
+['paroleS',['NO LISTADO: Parole por menos de 1 año','NOT LISTED: Parole under 1 year'],'n'],
+['daca',['NO LISTADO: DACA','NOT LISTED: DACA'],'n'],
+['tps',['NO LISTADO: TPS (protección temporal)','NOT LISTED: TPS'],'n'],
+['asyP',['NO LISTADO: Asilo solicitado, todavía pendiente','NOT LISTED: Asylum application pending'],'n'],
+['visa',['NO LISTADO: Visa temporal (trabajo, estudiante, turista)','NOT LISTED: Temporary visa (work, student, visitor)'],'n'],
+['ead',['NO LISTADO: Solo permiso de trabajo (EAD)','NOT LISTED: Work permit (EAD) only'],'n'],
+['none',['NO LISTADO: Sin estatus migratorio','NOT LISTED: No immigration status'],'n'],
+['unsure',['Otro o no estoy seguro','Other or not sure'],'r']];
+const isBat=v=>['bat1','bat2','bat3'].includes(v);
+function one(v,pet,home){const c=ST.find(x=>x[0]===v);if(!c)return{k:'m'};let k=c[2];if(k==='b')k=pet==='n'||home==='y'?'n':!pet||!home?'m':'r';return{k,c};}
+/* Entrante cubano o haitiano (REAA §501(e)): no exige parole vigente. */
+const CUASK=['paroleS','daca','tps','asyP','visa','ead','none','unsure'];
+function cub(v,base,nat,par,proc,ord){
+  if(!CUASK.includes(v))return base;
+  if(!nat||(nat==='y'&&(!par||!proc)))return{k:'m',c:base.c};
+  if(nat==='n'||(par==='n'&&proc==='n'))return base;
+  if(!ord)return{k:'m',c:base.c};
+  return{k:'r',c:ST.find(x=>x[0]==='cuhait')};
+}
+function s3a(s){const p=[cub(s.st,one(s.st,s.stPet,s.stHome),s.cuNat,s.cuPar,s.cuProc,s.cuOrd)];if(s.fs==='mfj')p.push(cub(s.spSt,one(s.spSt,s.spPet,s.spHome),s.spCuNat,s.spCuPar,s.spCuProc,s.spCuOrd));const k=['q','m','r','n'].find(x=>p.some(y=>y.k===x));return{k,p};}
+function status3a(s){const r=Res('s3a'),{k,p}=s3a(s);
+  r.law=[['8 U.S.C. §1641(b) y (c)','https://www.law.cornell.edu/uscode/text/8/1641'],['Reglamento final / Final rule T.D. 10064','https://www.federalregister.gov/d/2026-26208'],['USCIS: Cuban-Haitian Entrants','https://www.uscis.gov/save/resources/information-for-save-users-cuban-haitian-entrants'],['Schedule 3-A (borrador / draft)','https://www.irs.gov/pub/irs-dft/f1040s3a--dft.pdf']];
+  p.forEach(x=>{if(!x.c)return;r.notes.push(x.c[1]);if(x.c[3])r.docs.push(x.c[3]);});
+  if(k==='q')r.notes.push(['Línea 8 del Schedule 3-A: "Sí" (preliminar).'+(s.fs==='mfj'?' En conjunta basta con un cónyuge.':''),'Schedule 3-A line 8: "Yes" (preliminary).'+(s.fs==='mfj'?' On a joint return one spouse is enough.':'')]);
+  if(k==='n')r.fail.push(['No es "qualified alien": no recibe la parte reembolsada. El crédito sí puede reducir el impuesto.','Not a qualified alien: the refunded portion is not paid. The credit can still reduce tax.']);
+  if(p.some(y=>y.c&&y.c[0]==='cuhait'))r.notes.push(['Entrante cubano o haitiano (guía de USCIS, no del IRS): sin orden de remoción final y además parole recibido sin otro estatus, o en remoción, o con asilo pendiente. Por verificar: un parole vencido podría contar, pero la guía no lo dice expresamente.','Cuban or Haitian entrant (USCIS guidance, not IRS): no final removal order and either was paroled with no other status, is in removal proceedings, or has asylum pending. To be verified: expired parole may count, but the guidance does not say so expressly.']);
+  if(p.some(y=>y.c&&y.c[0]==='parole1'))r.notes.push(['El parole debe seguir vigente al presentar. Uno ya vencido no cuenta por sí solo (salvo que encaje en otra categoría, como entrante cubano o haitiano).','Parole must still be current when filing. Expired parole does not count on its own (unless another category applies, such as Cuban or Haitian entrant).']);
+  r.notes.push(['Para cualquier duda de estatus migratorio, remite al cliente a un abogado de inmigración antes de firmar la certificación.','For any immigration status question, refer the client to an immigration attorney before they sign the certification.']);
+  if(s.decline==='y')r.notes.push(['Renuncia a la parte reembolsada: no tiene que contestar el estatus en la declaración (Schedule 3-A, línea 7).','Waives the refunded portion: no status answer is needed on the return (Schedule 3-A, line 7).']);
+  if(k==='r')r.review.push(['Revisar documentos. En casos de maltrato se exige además una "conexión sustancial" con la necesidad del beneficio, que evalúa la agencia.','Review documents. Battered alien cases also require a "substantial connection" to the need for the benefit, judged by the agency.']);
+  if(k==='m')r.missing.push(['Completa el estatus'+(s.fs==='mfj'?' de ambos cónyuges':''),'Complete the status'+(s.fs==='mfj'?' of both spouses':'')]);
+  r.notes.push(['El estatus se mide el día en que se presenta la declaración que reclama el crédito por primera vez. La regla es final (publicación programada para el 23 dic 2026) y aplica a 2026. Los documentos sugeridos son una recomendación de trabajo, no un requisito publicado.','Status is tested on the day the return first claiming the credit is filed. The rule is final (publication scheduled for Dec 23, 2026) and applies to 2026. Suggested documents are a working recommendation, not a published requirement.']);
+  return done(r);}
+function fpb(r,s){
+  r.notes.push(['El estatus se mide el día en que se presenta la primera declaración que reclama el crédito.','Status is tested on the day the return first claiming the credit is filed.']);
+  if(s.decline==='y'){r.review.push(['Renuncia a la parte reembolsada (Schedule 3-A, línea 7): no se cobra y no contesta el estatus.','Waives the refunded portion (Schedule 3-A, line 7): it is not paid and no status answer is needed.']);r.docs.push(['Schedule 3-A','Schedule 3-A']);return;}
+  const k=s3a(s).k;
+  if(k==='n')r.review.push(['Estatus no calificado (T.D. 10064): la parte reembolsada no se paga. Si lo reclama así en la original, una enmienda posterior no la recupera. Si espera un cambio de estatus, evalúalo ANTES de presentar.','Status not qualified (T.D. 10064): the refunded portion is not paid. If claimed this way on the original return, a later amendment does not recover it. If a status change is expected, evaluate it BEFORE filing.']);
+  if(k==='r')r.review.push(['Estatus por revisar (Schedule 3-A).','Status needs review (Schedule 3-A).']);
+  if(k==='m')r.missing.push(['Completa el estatus migratorio (Schedule 3-A)','Complete the immigration status (Schedule 3-A)']);
+  r.docs.push(['Schedule 3-A si hay parte reembolsable','Schedule 3-A if there is a refundable portion']);}
+/* Si no hay derecho al reembolso (estatus o renuncia), no se muestra como cobro sino como lo que se deja de recibir. */
+const noRefund=s=>s.decline==='y'||((s.st||s.spSt)&&s3a(s).k==='n');
+function markLost(r,s){
+  if(!noRefund(s)||r.ri==null||!r.amounts[r.ri]||!(r.rv>0))return r;
+  r.amounts[r.ri]=[[r.rn[0]+': deja de recibir como reembolso (hasta)',r.rn[1]+': refund not received (up to)'],usd(r.rv)];
+  r.lost=r.rv;return r;
+}
+function lossInfo(list,s){
+  const l=list.filter(r=>r.lost);if(!l.length)return null;
+  const total=l.reduce((a,r)=>a+r.lost,0),tax=num(s.taxLeft);
+  const rows=l.map(r=>[r.rn,usd(r.lost)]);
+  rows.push([['Total de partes reembolsables afectadas','Total affected refundable amounts'],usd(total)]);
+  if(tax!=null){rows.push([['Se aprovecha contra el impuesto','Used against tax'],usd(Math.min(total,tax))]);rows.push([['DEJA DE RECIBIR (estimado)','NOT RECEIVED (estimate)'],usd(Math.max(0,total-tax))]);}
+  const note=tax!=null?['Estimado según T.D. 10064: créditos reembolsables afectados menos el impuesto restante. Las retenciones y pagos estimados se devuelven igual.','Estimate under T.D. 10064: affected refundable credits minus remaining tax. Withholding and estimated payments are still refunded.']
+    :['Es el máximo. Anota en Ingresos el "impuesto después de créditos no reembolsables" para estimar cuánto deja de recibir.','This is the maximum. Enter "tax after nonrefundable credits" under Income to estimate the amount not received.'];
+  return{rows,note,value:usd(tax!=null?Math.max(0,total-tax):total),label:tax!=null?['Deja de recibir (estimado)','Not received (estimate)']:['Deja de recibir (hasta)','Not received (up to)']};
+}
+/* Puntos sin confirmación en una fuente oficial definitiva. No cambian el resultado. */
+function addVerify(r,s){
+  const v=(es,en)=>r.verify.push([es,en]);
+  if(r.id==='s3a'){
+    v('Schedule 3-A y sus instrucciones siguen en borrador; la tabla de estatus dice "Reserved".','Schedule 3-A and its instructions are still drafts; the status table reads "Reserved".');
+    const has=k=>s3a(s).p.some(y=>y.c&&y.c[0]===k);
+    if(has('cuhait'))v('Entrante cubano o haitiano sin la categoría marcada directamente o sin parole vigente: el criterio viene de USCIS, no del IRS.','Cuban or Haitian entrant status, especially without current parole: the test comes from USCIS, not the IRS.');
+    if(has('parole1'))v("Si el parole ya venció a la fecha de presentación, por sí solo no cuenta: se exige estar con parole de 1 año o más (8 U.S.C. 1641(b)(4)) y el parole termina al vencer (8 CFR 212.5(e)(1)). Es lectura de las normas; el IRS no lo dice expresamente.","If parole has expired by the filing date, it does not count on its own: the person must be paroled for at least 1 year (8 U.S.C. 1641(b)(4)) and parole ends at expiration (8 CFR 212.5(e)(1)). This is a reading of the rules; the IRS does not say it expressly.");
+    if(has('trata'))v('Víctima de trata sin visa T: 22 U.S.C. 7105(b)(1) la equipara a refugiado, pero ni el IRS ni el reglamento dicen cómo aplica a estos créditos. HHS emite la certificación (acf.gov).','Trafficking victim without a T visa: 22 U.S.C. 7105(b)(1) treats them like refugees, but neither the IRS nor the rule says how it applies to these credits.');
+  }
+  if(r.id==='eitc')v('El monto es una aproximación por fórmula: confirmar con la tabla EIC.','The amount is a formula approximation: confirm with the EIC Table.');
+  if(r.id==='ctc')v('Schedule 8812 en borrador. La app no calcula el método alterno de ACTC para 3 o más hijos.','Schedule 8812 is a draft. The app does not compute the alternative ACTC method for 3+ children.');
+    if(r.id==='edu')v('Form 8863 en borrador: regla de menores de 24 para la parte reembolsable y excepciones del 1098-T.','Form 8863 is a draft: under-24 rule for the refundable part and 1098-T exceptions.');
+  if(r.id==='ptc')v('Form 8962 en borrador. La contribución esperada es aproximada (interpolación).','Form 8962 is a draft. The expected contribution is approximate (interpolation).');
+  if(r.id==='dep'||r.id==='hoh')v('La Pub. 501 de 2026 no está disponible (el borrador revisado es de 2025). El límite de $5,300 sí está confirmado en Rev. Proc. 2025-32.','The 2026 Pub. 501 is not available (the draft reviewed is for 2025). The $5,300 limit is confirmed in Rev. Proc. 2025-32.');
+  return r;
+}
+function prior(r,s){if(s.denied==='y')r.review.push(['Crédito denegado o reducido antes: revisa Form 8862 y posibles vetos de 2 o 10 años.','Credit previously disallowed or reduced: check Form 8862 and possible 2 or 10 year bans.']);}
+
+function eitc(s,x){
+  const r=Res('eitc');common(r,s);
+  r.law=[['IRC §32; Rev. Proc. 2025-32 §4.06','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['Pub. 596 (2026)','https://www.irs.gov/publications/p596'],['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
+  r.docs=[['Tarjetas de Seguro Social de todos','Social Security cards for everyone'],['W-2, 1099 y libros del negocio (ingresos y gastos)','W-2s, 1099s and business books (income and expenses)'],['Prueba de residencia del menor (escuela, médico, arrendamiento)','Proof of child residency (school, medical, lease)'],['Form 8867 (tu diligencia debida); Schedule EIC si hay hijos','Form 8867 (your due diligence); Schedule EIC if children']];
+  need(r,s.earned,'Ingreso del trabajo','Earned income');
+  need(r,s.invest,'Ingreso de inversión','Investment income');
+  if(s.tin&&(s.fs!=='mfj'||s.spTin)&&!x.tpSSN)r.fail.push(['Se requiere SSN válido del contribuyente y del cónyuge (MFJ). El ITIN no sirve.','A valid SSN is required for taxpayer and spouse (MFJ). ITIN does not qualify.']);
+  need(r,s.tin,'Tipo de identificación del contribuyente','Taxpayer ID type');
+  if(s.fs==='mfj')need(r,s.spTin,'Tipo de identificación del cónyuge','Spouse ID type');
+  resident(r,s);
+  ask(r,s.f2555,'y','Presenta Form 2555.','Files Form 2555.','¿Presenta Form 2555?','Filing Form 2555?');
+  ask(r,s.isDep,'y','Puede ser dependiente o hijo calificado de otra persona.','Can be another person\'s dependent or qualifying child.','¿Puede otro reclamarlo?','Can someone else claim them?');
+  if(num(s.invest)>12200)r.fail.push(['Ingreso de inversión mayor de $12,200.','Investment income over $12,200.']);
+  if(x.ei!=null&&x.ei<=0)r.fail.push(['No hay ingreso del trabajo.','No earned income.']);
+  let n=0,noSsn=0;
+  s.deps.forEach((d,i)=>{const p=analyze(d,s);
+    if(p.missing)return incomplete(r,i);
+    const c={ok:p.eitc&&d.usHome==='y'};if(c.ok){d.tin==='ssn'?n++:noSsn++;}
+    if(c.ok&&d.custody==='custodial8332')r.notes.push(['Persona '+(i+1)+': el Form 8332 no transfiere el EITC; lo conserva el padre custodio.','Person '+(i+1)+': Form 8332 does not transfer the EITC; the custodial parent keeps it.']);
+    if(c.ok&&d.tiebreak==='y')r.review.push(P_(['documenta por qué gana el desempate.','document why the tie-breaker is won.'],i));});
+  if(noSsn)r.notes.push(['Hijos sin SSN válido no cuentan para el monto.','Children without a valid SSN do not count toward the amount.']);
+  n=Math.min(n,3);
+  const open=s.deps.some(d=>analyze(d,s).missing);
+  if(s.fs==='mfs'){
+    if(!need(r,s.separated,'¿Cumple la regla de cónyuges separados?','Meets separated spouse rule?'));
+    else if(!open&&(s.separated!=='y'||!(n+noSsn)))r.fail.push(['MFS solo califica con hijo calificado y la regla de separación (vivir aparte los últimos 6 meses, o separación legal).','MFS qualifies only with a qualifying child and the separation rule (apart last 6 months, or legal separation).']);
+  }
+  if(!open&&n===0){
+    const a=num(s.age),b=num(s.spAge);
+    if(need(r,s.age,'Edad del contribuyente','Taxpayer age')){const ok=v=>v!=null&&v>=25&&v<65;if(!ok(a)&&!(x.joint&&ok(b)))r.fail.push(['Sin hijo calificado se exige edad de 25 a 64 (en MFJ basta uno).','Without a qualifying child, age 25 to 64 is required (one spouse on MFJ).']);}
+    ask(r,s.usHome,'n','Sin hijo calificado debe vivir en EE. UU. más de medio año.','Without a child, must live in the US more than half the year.','¿Vivió en EE. UU. más de medio año?','Lived in the US more than half the year?');
+  }
+  if(n===0&&noSsn)r.notes.push(['Sin hijo con SSN solo cabe el EITC sin hijos, con sus requisitos de edad y residencia (Pub. 596).','Without a child with an SSN only the self-only EIC is possible, with its age and residency rules (Pub. 596).']);
+  const t=EITC[open?3:n],[th,end]=x.joint?t.j:t.s;
+  if(x.agi!=null&&x.agi>=end||x.ei!=null&&x.ei>=end)r.fail.push(['AGI o ingreso del trabajo llega al límite de '+usd(end)+' con '+(open?3:n)+' hijo(s).','AGI or earned income reaches the '+usd(end)+' limit with '+(open?3:n)+' child(ren).']);
+  if(!open&&x.agi!=null&&x.ei!=null){const up=t.max*Math.min(x.ei,t.eia)/t.eia,b=Math.max(x.agi,x.ei),dn=b<=th?t.max:t.max*Math.max(0,end-b)/(end-th);
+    r.amounts=[[['Estimado con '+n+' hijo(s) con SSN','Estimate with '+n+' child(ren) with SSN'],usd(Math.min(up,dn))]];r.ri=0;r.rv=Math.min(up,dn);r.rn=['EITC','EITC'];}
+  r.notes.push(['Es un estimado: el monto final sale de la tabla EIC. El IRS no emite reembolsos con EITC antes de mediados de febrero.','Estimate only: the final amount comes from the EIC Table. The IRS does not issue EITC refunds before mid-February.']);
+  r.tips.push(['Si hay negocio propio, deduce todos los gastos permitidos (Rev. Rul. 56-407). No se pueden omitir gastos para subir el crédito.','For self-employment, deduct all allowable expenses (Rev. Rul. 56-407). Expenses cannot be omitted to raise the credit.']);
+  fpb(r,s);prior(r,s);return done(r);
+}
+
+function ctc(s,x){
+  const r=Res('ctc');common(r,s);
+  r.law=[['IRC §24; Rev. Proc. 2025-32 §4.05','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['IRS: Child Tax Credit','https://www.irs.gov/credits-deductions/individuals/child-tax-credit'],['Instr. Schedule 8812 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i1040s8--dft.pdf']];
+  r.docs=[['SSN de cada hijo; SSN o ITIN de los demás','SSN for each child; SSN or ITIN for others'],['Prueba de parentesco y residencia','Proof of relationship and residency'],['Form 8332 si aplica','Form 8332 if applicable'],['Schedule 8812 y Form 8867','Schedule 8812 and Form 8867']];
+  need(r,s.tin,'Tipo de identificación del contribuyente','Taxpayer ID type');
+  if(s.fs==='mfj')need(r,s.spTin,'Tipo de identificación del cónyuge','Spouse ID type');
+  resident(r,s);
+  ask(r,s.isDep,'y','Si es dependiente de otro, no puede reclamar dependientes.','A dependent of another cannot claim dependents.','¿Puede otro reclamarlo?','Can someone else claim them?');
+  if(x.tpTin==='none'&&s.tin&&(s.fs!=='mfj'||s.spTin))r.fail.push(['Contribuyente (y cónyuge) necesitan SSN o ITIN.','Taxpayer (and spouse) need an SSN or ITIN.']);
+  let k=0,o=0;
+  s.deps.forEach((d,i)=>{const p=analyze(d,s);
+    if(p.missing)return incomplete(r,i);
+    if(!p.dependent){if(p.kept)r.notes.push(P_(['liberó el reclamo con Form 8332; CTC/ODC corresponde al padre no custodio.','claim released by Form 8332; CTC/ODC goes to the noncustodial parent.'],i));return;}
+    if(d.status!=='us'){r.notes.push(P_(['es dependiente, pero reside en México o Canadá sin ser ciudadano ni residente de EE. UU.: no hay CTC ni ODC.','is a dependent, but lives in Mexico or Canada without US citizenship or residency: no CTC or ODC.'],i));return;}
+    const childOK=(p.qc||(p.nc&&num(d.age)<19))&&num(d.age)<17&&d.tin==='ssn'&&x.tpTin==='ssnOne';
+    if(childOK)k++;else if(['ssn','itin','atin'].includes(d.tin))o++;});
+  if(!k&&!o&&!r.missing.length)r.fail.push(['Ninguna persona cumple para CTC ni ODC.','No person qualifies for CTC or ODC.']);
+  if(x.agi!=null){
+    const th=x.joint?400000:200000,red=x.agi>th?Math.ceil((x.agi-th)/1000)*50:0,tot=Math.max(0,k*2200+o*500-red);
+    if(!tot&&(k||o))r.fail.push(['El crédito se elimina por completo por el ingreso.','Income phases the credit out completely.']);
+    r.amounts=[[['CTC: '+k+' hijo(s) / ODC: '+o,'CTC: '+k+' child(ren) / ODC: '+o],usd(tot)]];
+    if(k&&x.ei!=null){const cap=Math.min(k*1700,Math.max(0,x.ei-2500)*.15,tot);r.amounts.push([['Tope estimado de ACTC (reembolsable)','Estimated ACTC ceiling (refundable)'],usd(cap)]);r.ri=1;r.rv=cap;r.rn=['ACTC','ACTC'];}
+  }
+  r.notes.push(['El total se limita al impuesto; solo la porción ACTC es reembolsable. Con 3 o más hijos hay un cálculo alterno (impuestos de Seguro Social) en Schedule 8812 Parte II-B.','The total is limited by tax; only ACTC is refundable. With 3+ children there is an alternative computation (Social Security taxes) in Schedule 8812 Part II-B.']);
+  if(k){fpb(r,s);if(s.f2555==='y')r.review.push(['Con Form 2555 no hay ACTC.','No ACTC if filing Form 2555.']);}
+  prior(r,s);return done(r);
+}
+
+function care(s,x){
+  const r=Res('care');common(r,s);
+  r.law=[['IRC §21 (P.L. 119-21 §70405)','https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions'],['Instr. Form 2441 (2026)','https://www.irs.gov/instructions/i2441']];
+  r.docs=[['Nombre, dirección y TIN del proveedor (Form W-10)','Provider name, address and TIN (Form W-10)'],['Recibos de pago','Payment receipts'],['W-2 casilla 10 (beneficios de cuidado)','W-2 box 10 (care benefits)'],['Form 2441','Form 2441']];
+  ask(r,s.careAny,'n','No pagó cuidado para poder trabajar o buscar trabajo.','No care paid in order to work or look for work.','¿Pagó cuidado para trabajar o buscar trabajo?','Paid care to work or look for work?');
+  if(s.careAny==='n')return done(r);
+  need(r,s.careExp,'Gastos de cuidado','Care expenses');
+  ask(r,s.careProv,'n','Falta identificar al proveedor (o demostrar diligencia).','Provider not identified (or due diligence shown).','¿Tiene datos del proveedor?','Have provider details?');
+  ask(r,s.careRel,'y','El pago fue al cónyuge, a un dependiente, a un hijo menor de 19 o al otro padre del menor.','Paid to spouse, a dependent, own child under 19, or the child\'s other parent.','¿Pagó a un familiar excluido?','Paid an excluded relative?');
+  if(s.fs==='mfs')ask(r,s.careMfs,'n','MFS no califica sin la excepción: vivir aparte los últimos 6 meses, hogar de la persona calificada más de medio año y pagar más de la mitad.','MFS does not qualify without the exception: lived apart the last 6 months, home of the qualifying person over half the year and paid over half its cost.','¿Cumple la excepción MFS para cuidado?','Meets the MFS exception for care?');
+  let q=0;
+  s.deps.forEach((d,i)=>{const p=analyze(d,s),a=num(d.age);
+    if(p.missing)return incomplete(r,i);
+    const mine=(p.qc&&p.dependent)||p.kept;
+    const child=a<13&&mine&&d.months==='more';
+    const dis=d.disabled==='y'&&d.months==='more'&&(p.dependent||p.onlyGross);
+    if(child||dis)q++;
+    else if(a===13&&mine)r.review.push(P_(['si cumplió 13 en 2026, cuentan los gastos anteriores al cumpleaños.','if they turned 13 in 2026, expenses before the birthday count.'],i));});
+  if(s.spDisabled==='y'&&x.joint)q++;
+  if(!q&&!r.missing.length&&!r.review.length)r.fail.push(['No hay persona calificada (menor de 13 dependiente, o persona incapaz de cuidarse).','No qualifying person (dependent under 13, or person unable to self-care).']);
+  let low=x.ei;
+  if(x.joint){if(need(r,s.earnLow,'Ingreso del trabajo del cónyuge que gana menos','Earned income of lower-earning spouse'))low=num(s.earnLow);}
+  if(low!=null&&low<=0)r.fail.push(['Se necesita ingreso del trabajo (en MFJ, de ambos). Si un cónyuge es estudiante de tiempo completo o incapacitado, ingresa el monto atribuido: $250 por mes (1 persona) o $500 (2+).','Earned income required (both on MFJ). For a full-time student or disabled spouse enter the deemed amount: $250/month (1 person) or $500 (2+).']);
+  if(x.agi!=null&&s.careExp!==''&&q&&low!=null){
+    const excl=num(s.careFsa)||0,lim=Math.max(0,(q>1?6000:3000)-excl),base=Math.max(0,Math.min(num(s.careExp)-excl,lim,low)),p=pct21(x.agi,x.joint);
+    r.amounts=[[['Tasa según AGI','Rate by AGI'],p+'%'],[['Gasto que cuenta','Expenses counted'],usd(base)],[['Crédito estimado (no reembolsable)','Estimated credit (nonrefundable)'],usd(base*p/100)]];
+    if(!base&&excl)r.fail.push(['Los beneficios excluidos del empleador agotan el límite.','Excluded employer benefits use up the limit.']);
+  }
+  r.tips.push(['Compara con una FSA de cuidado de dependientes del empleador (exclusión hasta $7,500 en 2026). Lo excluido reduce el límite del crédito.','Compare with an employer dependent care FSA (exclusion up to $7,500 in 2026). Excluded amounts reduce the credit limit.']);
+  return done(r);
+}
+
+function phase(m,j){const a=j?160000:80000,w=j?20000:10000;return Math.min(1,Math.max(0,(a+w-m)/w));}
+function edu(s,x){
+  const r=Res('edu');common(r,s);
+  r.law=[['IRC §25A','https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc'],['Instr. Form 8863 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8863--dft.pdf']];
+  r.docs=[['Form 1098-T','Form 1098-T'],['EIN de la institución (AOTC)','School EIN (AOTC)'],['Recibos de matrícula y materiales; becas','Tuition and materials receipts; scholarships'],['Form 8863; Form 8867 si es AOTC','Form 8863; Form 8867 for AOTC']];
+  ask(r,s.eduAny,'n','No hay gastos de educación superior.','No higher education expenses.','¿Hubo gastos de educación superior?','Any higher education expenses?');
+  if(s.eduAny==='n')return done(r);
+  need(r,s.eduExp,'Gastos calificados netos','Net qualified expenses');
+  if(s.fs==='mfs')r.fail.push(['No se permite con MFS.','Not allowed with MFS.']);
+  resident(r,s);
+  ask(r,s.isDep,'y','Si otro puede reclamarlo como dependiente, no puede tomar el crédito.','If claimed as another\'s dependent, cannot take the credit.','¿Puede otro reclamarlo?','Can someone else claim them?');
+  need(r,s.tin,'Tipo de identificación','ID type');
+  if(s.tin&&(s.fs!=='mfj'||s.spTin)&&!x.anySSN)r.fail.push(['Desde 2026 se exige SSN válido para trabajar (en MFJ basta un cónyuge).','From 2026 a work-valid SSN is required (one spouse suffices on MFJ).']);
+  ask(r,s.stuSsn,'n','El estudiante dependiente no tiene SSN válido.','Dependent student lacks a valid SSN.','¿El estudiante tiene SSN válido? (Sí si eres tú)','Does the student have a valid SSN? (Yes if it is the taxpayer)');
+  ask(r,s.t1098,'n','Sin Form 1098-T (revisa las excepciones de las instrucciones).','No Form 1098-T (check the exceptions in the instructions).','¿Tiene Form 1098-T?','Has Form 1098-T?');
+  if(x.agi!=null&&x.agi>=(x.joint?180000:90000))r.fail.push(['MAGI en o sobre el límite.','MAGI at or above the limit.']);
+  const aq=[s.eduFirst4,s.eduPrior,s.eduHalf,s.eduDrug];
+  let aotc=null;
+  if(aq.every(Boolean))aotc=s.eduFirst4==='y'&&s.eduPrior==='y'&&s.eduHalf==='y'&&s.eduDrug==='n';
+  else r.missing.push(['Responde las 4 preguntas del AOTC','Answer the 4 AOTC questions']);
+  if(aotc===false)r.notes.push(['No cumple AOTC; evalúa solo Lifetime Learning.','Does not meet AOTC; consider Lifetime Learning only.']);
+  if(x.agi!=null&&s.eduExp!==''){const e=num(s.eduExp),f=phase(x.agi,x.joint);
+    if(aotc){const a=(Math.min(e,2000)+.25*Math.max(0,Math.min(e,4000)-2000))*f;r.amounts.push([['AOTC por este estudiante','AOTC for this student'],usd(a)]);
+      r.amounts.push([['Parte reembolsable (hasta 40%)','Refundable part (up to 40%)'],usd(a*.4)]);r.ri=r.amounts.length-1;r.rv=a*.4;r.rn=['AOTC reembolsable','Refundable AOTC'];}
+    r.amounts.push([['Lifetime Learning (por declaración)','Lifetime Learning (per return)'],usd(.2*Math.min(e,10000)*f)]);}
+  r.notes.push(['Solo un crédito por estudiante al año. Los montos son alternativas, no se suman.','One credit per student per year. The amounts are alternatives, not additive.']);
+  r.tips.push(['Los gastos pagados en 2026 para un periodo que empieza en enero a marzo de 2027 cuentan en 2026. Elegir cuándo pagar permite planificar.','Amounts paid in 2026 for a term starting January to March 2027 count in 2026, so payment timing can be planned.']);
+  if(aotc){r.review.push(['Parte reembolsable: verifica la regla para menores de 24 en las instrucciones.','Refundable part: check the under-24 rule in the instructions.']);fpb(r,s);}
+  prior(r,s);return done(r);
+}
+
+function adopt(s,x){
+  const r=Res('adopt');common(r,s);
+  r.law=[['IRC §23','https://www.law.cornell.edu/uscode/text/26/23'],['Instr. Form 8839 (2026)','https://www.irs.gov/instructions/i8839'],['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
+  r.docs=[['Sentencia o decreto de adopción, o documentos del proceso','Adoption decree or process documents'],['Recibos de gastos (agencia, tribunal, abogado, viajes)','Expense receipts (agency, court, attorney, travel)'],['Determinación estatal o tribal de necesidades especiales','State or tribal special needs determination'],['SSN, ATIN o ITIN del menor','Child SSN, ATIN or ITIN'],['W-2 casilla 12 código T; Form 8839','W-2 box 12 code T; Form 8839']];
+  ask(r,s.adoptAny,'n','No hubo adopción ni intento de adopción.','No adoption or attempted adoption.','¿Adoptó o intentó adoptar?','Adopted or tried to adopt?');
+  if(s.adoptAny==='n')return done(r);
+  need(r,s.adoptKind,'Tipo de adopción','Type of adoption');
+  need(r,s.adoptFinal,'¿Cuándo finalizó?','When was it final?');
+  ask(r,s.adoptChild,'n','El menor debe tener menos de 18 o ser incapaz de cuidarse.','Child must be under 18 or unable to self-care.','¿Menor de 18 o incapaz de cuidarse?','Under 18 or unable to self-care?');
+  ask(r,s.adoptExcl,'y','No califica la adopción del hijo del cónyuge ni la gestación subrogada.','Adopting a spouse\'s child or surrogacy does not qualify.','¿Hijo del cónyuge o subrogación?','Spouse\'s child or surrogacy?');
+  if(s.fs==='mfs')ask(r,s.adoptMfs,'n','MFS no califica sin la excepción de separados.','MFS does not qualify without the separated exception.','¿Cumple la excepción de separados para adopción?','Meets the separated exception for adoption?');
+  if(s.adoptKind==='foreign'&&s.adoptFinal==='no')r.fail.push(['Un hijo extranjero solo da crédito cuando la adopción es final.','A foreign child qualifies only once the adoption is final.']);
+  const special=s.adoptKind==='special'&&s.adoptFinal==='y26';
+  const hasExp=special||need(r,s.adoptExp,'Gastos que corresponden a 2026','Expenses that belong to 2026');
+  const hasPrior=need(r,s.adoptPrior,'Crédito de años anteriores por este hijo (0 si ninguno)','Prior-year credit for this child (0 if none)');
+  if(x.agi!=null&&x.agi>=305080)r.fail.push(['MAGI de $305,080 o más.','MAGI of $305,080 or more.']);
+  if(x.agi!=null&&hasExp&&hasPrior){
+    const cap=Math.max(0,17670-num(s.adoptPrior)),base=special?cap:Math.max(0,Math.min(num(s.adoptExp),cap));
+    const tot=base*(1-Math.min(1,Math.max(0,(x.agi-265080)/40000))),ref=Math.min(5120,tot);
+    if(!base)r.fail.push(['No quedan gastos o límite para 2026.','No expenses or limit left for 2026.']);
+    r.amounts=[[['Crédito de adopción estimado','Estimated adoption credit'],usd(tot)],[['Parte reembolsable (máx. $5,120 por hijo)','Refundable part (max $5,120 per child)'],usd(ref)],[['No reembolsable (limitado al impuesto; se traspasa hasta 5 años)','Nonrefundable (limited to tax; 5-year carryforward)'],usd(tot-ref)]];r.ri=1;r.rv=ref;r.rn=['Adopción reembolsable','Refundable adoption credit'];
+    if(ref>0)fpb(r,s);
+  }
+  if(s.adoptTin==='n')r.review.push(['Obtén el TIN del menor: SSN, ATIN (Form W-7A) o ITIN (Form W-7).','Get the child\'s TIN: SSN, ATIN (Form W-7A) or ITIN (Form W-7).']);
+  if(num(s.adoptPrior)>0)r.review.push(['Hubo crédito antes: confirma la parte reembolsable y el traspaso en Form 8839.','Prior credit: confirm the refundable part and carryforward on Form 8839.']);
+  if(s.f2555==='y')r.review.push(['Con Form 2555, el MAGI suma el ingreso excluido.','With Form 2555, MAGI adds back excluded income.']);
+  r.notes.push(['Hijo de EE. UU.: lo pagado antes del año final se toma el año siguiente al pago; lo pagado en el año final o después, ese año. Hijo extranjero: lo pagado hasta el año final se toma en ese año.','US child: amounts paid before the final year are claimed the year after payment; in or after the final year, that year. Foreign child: amounts paid through the final year are claimed that year.']);
+  r.notes.push(['El crédito de adopción no exige SSN del contribuyente, pero la parte reembolsada sí exige estatus calificado.','The adoption credit does not require a taxpayer SSN, but the refunded portion requires qualified status.']);
+  r.tips.push(['Si el empleador tiene un programa de adopción, la exclusión y el crédito no pueden usar el mismo gasto.','With an employer adoption program, the exclusion and the credit cannot use the same expense.']);
+  prior(r,s);return done(r);
+}
+
+function saver(s,x){
+  const r=Res('saver');common(r,s);
+  r.law=[['IRC §25B; Notice 2025-67','https://www.irs.gov/pub/irs-drop/n-25-67.pdf'],['IRS: Saver\'s Credit','https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-credit-savers-credit']];
+  r.docs=[['W-2 casilla 12, estados de IRA, Form 5498','W-2 box 12, IRA statements, Form 5498'],['Form 1099-R (retiros recientes)','Form 1099-R (recent distributions)'],['Form 8880','Form 8880']];
+  need(r,s.contrib,'Aportes a retiro o ABLE (contribuyente)','Retirement or ABLE contributions (taxpayer)');
+  if(need(r,s.age,'Edad del contribuyente','Taxpayer age')&&num(s.age)<18&&!(x.joint&&num(s.spAge)>=18))r.fail.push(['Menor de 18.','Under 18.']);
+  ask(r,s.isDep,'y','Reclamado como dependiente por otro.','Claimed as a dependent by another.','¿Puede otro reclamarlo?','Can someone else claim them?');
+  if(!need(r,s.student,'¿Estudiante en 5 meses o más?','Student for 5+ months?'));
+  else if(s.student==='y'){if(x.joint&&num(s.spContrib)>0)r.review.push(['El estudiante no califica; el cónyuge puede calificar si no es estudiante.','The student does not qualify; the spouse may if not a student.']);else r.fail.push(['Estudiante.','Student.']);}
+  if(x.agi!=null&&s.fs){const t=SAVER[s.fs]||SAVER.other,rate=x.agi<=t[0]?50:x.agi<=t[1]?20:x.agi<=t[2]?10:0;
+    if(!rate)r.fail.push(['AGI sobre el límite de '+usd(t[2])+'.','AGI over the '+usd(t[2])+' limit.']);
+    const dist=num(s.dist)||0;
+    const own=s.student==='y'?0:Math.min(2000,Math.max(0,(num(s.contrib)||0)-dist)),sp=x.joint?Math.min(2000,Math.max(0,(num(s.spContrib)||0)-dist)):0;
+    if(s.contrib!==''&&own+sp<=0&&rate)r.fail.push(['No hay aportes netos (los retiros del periodo de prueba los reducen).','No net contributions (testing period distributions reduce them).']);
+    r.amounts=[[['Tasa','Rate'],rate+'%'],[['Crédito estimado (no reembolsable)','Estimated credit (nonrefundable)'],usd((own+sp)*rate/100)]];
+    r.tips.push(['Una IRA tradicional deducible hecha antes del 15 de abril de 2027 puede bajar el AGI y subir de tramo.','A deductible traditional IRA contribution made by April 15, 2027 can lower AGI and move up a tier.']);}
+  r.tips.push(['Desde 2027 el Saver\'s Match reemplaza este crédito para cuentas de retiro (ABLE puede seguir con el crédito).','Starting 2027 the Saver\'s Match replaces this credit for retirement accounts (ABLE may keep the credit).']);
+  return done(r);
+}
+
+function ptc(s,x){
+  const r=Res('ptc');common(r,s);
+  r.law=[['IRC §36B','https://www.irs.gov/credits-deductions/premium-tax-credit-ptc-overview'],['Instr. Form 8962 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8962--dft.pdf'],['Sin tope de devolución / No repayment cap','https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit']];
+  r.docs=[['Form 1095-A','Form 1095-A'],['Oferta de seguro del empleador y costo','Employer coverage offer and cost'],['Ingresos de todos en el hogar tributario','Income of everyone in the tax family'],['Form 8962','Form 8962']];
+  ask(r,s.mkt,'n','Sin póliza del Marketplace.','No Marketplace policy.','¿Tuvo seguro del Marketplace?','Had Marketplace coverage?');
+  if(s.mkt==='n')return done(r);
+  ask(r,s.otherCov,'y','Elegible para otra cobertura esencial (Medicare, Medicaid o plan del empleador asequible: hasta 9.96% del ingreso). Se evalúa mes por mes.','Eligible for other essential coverage (Medicare, Medicaid or affordable employer plan: up to 9.96% of income). Tested month by month.','¿Elegible para otra cobertura?','Eligible for other coverage?');
+  ask(r,s.lawful,'n','La persona cubierta no está legalmente presente.','Covered person not lawfully present.','¿Legalmente presente en EE. UU.?','Lawfully present in the US?');
+  ask(r,s.isDep,'y','Reclamado como dependiente por otro.','Claimed as a dependent by another.','¿Puede otro reclamarlo?','Can someone else claim them?');
+  if(s.fs==='mfs'){if(need(r,s.abuse,'¿Víctima de abuso o abandono conyugal?','Domestic abuse or abandonment exception?')&&s.abuse!=='y')r.fail.push(['MFS no califica salvo excepción.','MFS does not qualify without an exception.']);}
+  const size=num(s.size),inc=num(s.magi)!=null?num(s.magi):x.agi;
+  need(r,s.size,'Tamaño del hogar tributario','Tax family size');
+  if(size>=1&&inc!=null){
+    const[b,add]=FPL[s.state||'c'],line=b+add*(size-1),pct=Math.floor(inc/line*100);
+    r.amounts=[[['% de la línea de pobreza (guía 2025)','% of poverty line (2025 guideline)'],pct+'%']];
+    if(inc>line*4){r.fail.push(['Ingreso sobre 400% ('+usd(line*4)+'). En general debe devolver todo el APTC recibido (hay excepciones en las instrucciones del Form 8962).','Income over 400% ('+usd(line*4)+'). Generally all APTC received must be repaid (see exceptions in the Form 8962 instructions).']);
+      if(inc<=line*4.5)r.tips.push(['Faltan '+usd(inc-line*4)+' para bajar a 400%. Evalúa IRA tradicional deducible, HSA o SEP/Solo 401(k) si califica.','Income is '+usd(inc-line*4)+' above 400%. Consider a deductible traditional IRA, HSA or SEP/Solo 401(k) if eligible.']);}
+    else if(pct<100)r.review.push(['Bajo 100%: solo califica si el Marketplace estimó 100% a 400%, hubo APTC y no hubo datos falsos intencionales o temerarios.','Below 100%: qualifies only if the Marketplace estimated 100% to 400%, APTC was paid and no intentional or reckless false information.']);
+    else r.amounts.push([['Contribución anual esperada (aprox.)','Expected annual contribution (approx.)'],usd(inc*figure(pct)/100)]);
+  }
+  r.notes.push(['El PTC depende de la prima del plan de referencia (SLCSP) del 1095-A. Si hubo APTC, hay que presentar Form 8962 aunque no califique.','PTC depends on the benchmark (SLCSP) premium on Form 1095-A. If APTC was paid, Form 8962 must be filed even if ineligible.']);
+  r.tips.push(['No hay tope de devolución desde 2026: reporta cambios de ingreso al Marketplace durante el año.','No repayment cap from 2026: report income changes to the Marketplace during the year.']);
+  return done(r);
+}
+function evaluate(s){const x=derive(s);return[s.st||s.spSt?status3a(s):null,dependents(s),hohActive(s)?hohAnalyze(s).result:null,eitc(s,x),ctc(s,x),care(s,x),edu(s,x),adopt(s,x),saver(s,x),ptc(s,x)].filter(Boolean).map(r=>addVerify(markLost(r,s),s));}
+let lang='es';
+const L=a=>a[lang==='es'?0:1];
+const fresh=()=>({deps:[]});
+let S=new Proxy(fresh(),{get:(t,k)=>k in t?t[k]:''});
+const reset=()=>{S=new Proxy(fresh(),{get:(t,k)=>k in t?t[k]:''});};
+const YN=[['y',['Sí','Yes']],['n',['No','No']]];
+const TIN=[['ssn',['SSN válido para trabajar','Work-valid SSN']],['itin',['ITIN','ITIN']],['none',['Ninguno','None']]];
+const SECTIONS=[
+['Contribuyente','Taxpayer',[
+ ['fs',['Estado civil tributario','Filing status'],[['single',['Soltero','Single']],['mfj',['Casado en conjunto (MFJ)','Married filing jointly']],['mfs',['Casado por separado (MFS)','Married filing separately']],['hoh',['Cabeza de familia (HOH)','Head of household']],['qss',['Viudo calificado (QSS)','Qualifying surviving spouse']]]],
+ ['separated',['¿Cumple la regla de cónyuges separados?','Meets the separated spouse rule?'],YN,s=>s.fs==='mfs'],
+ ['age',['Edad al 31/12/2026','Age on 12/31/2026'],'n'],
+ ['spAge',['Edad del cónyuge','Spouse age'],'n',s=>s.fs==='mfj'],
+ ['tin',['Identificación del contribuyente','Taxpayer ID'],TIN],
+ ['spTin',['Identificación del cónyuge','Spouse ID'],TIN,s=>s.fs==='mfj'],
+ ['nra',['¿Extranjero no residente en algún momento de 2026?','Nonresident alien at any time in 2026?'],YN],
+ ['usHome',['¿Vivió en EE. UU. más de medio año?','Lived in the US more than half the year?'],YN],
+ ['isDep',['¿Otra persona puede reclamarlo?','Can someone else claim the taxpayer?'],YN],
+ ['denied',['¿Algún crédito denegado o reducido antes?','Any credit previously disallowed or reduced?'],YN],
+ ['f2555',['¿Presenta Form 2555?','Filing Form 2555?'],YN]]],
+['Estatus para Schedule 3-A (8 U.S.C. §1641)','Schedule 3-A status (8 U.S.C. §1641)',[
+ ['st',['Estatus del contribuyente','Taxpayer status'],ST.map(x=>[x[0],x[1]])],
+ ['stPet',['¿Petición aprobada o pendiente con caso prima facie?','Petition approved or pending with prima facie case?'],YN,s=>isBat(s.st)],
+ ['stHome',['¿El agresor vive en el mismo hogar?','Does the abuser live in the same household?'],YN,s=>isBat(s.st)],
+ ['cuNat',['¿Es nacional de Cuba o Haití?','National of Cuba or Haiti?'],YN,s=>CUASK.includes(s.st)],
+ ['cuPar',['¿Recibió parole alguna vez (aunque esté vencido)?','Ever paroled (even if expired)?'],YN,s=>CUASK.includes(s.st)&&s.cuNat==='y'],
+ ['cuProc',['¿Está en proceso de remoción o tiene asilo pendiente?','In removal proceedings or asylum pending?'],YN,s=>CUASK.includes(s.st)&&s.cuNat==='y'],
+ ['cuOrd',['¿Tiene orden de remoción final?','Has a final removal order?'],YN,s=>CUASK.includes(s.st)&&s.cuNat==='y'&&(s.cuPar==='y'||s.cuProc==='y')],
+ ['spSt',['Estatus del cónyuge','Spouse status'],ST.map(x=>[x[0],x[1]]),s=>s.fs==='mfj'],
+ ['spPet',['Cónyuge: ¿petición aprobada o prima facie?','Spouse: petition approved or prima facie?'],YN,s=>s.fs==='mfj'&&isBat(s.spSt)],
+ ['spHome',['Cónyuge: ¿el agresor vive en el mismo hogar?','Spouse: does the abuser live in the same household?'],YN,s=>s.fs==='mfj'&&isBat(s.spSt)],
+ ['spCuNat',['Cónyuge: ¿es nacional de Cuba o Haití?','Spouse: national of Cuba or Haiti?'],YN,s=>s.fs==='mfj'&&CUASK.includes(s.spSt)],
+ ['spCuPar',['Cónyuge: ¿recibió parole alguna vez (aunque esté vencido)?','Spouse: ever paroled (even if expired)?'],YN,s=>s.fs==='mfj'&&CUASK.includes(s.spSt)&&s.spCuNat==='y'],
+ ['spCuProc',['Cónyuge: ¿en remoción o con asilo pendiente?','Spouse: in removal proceedings or asylum pending?'],YN,s=>s.fs==='mfj'&&CUASK.includes(s.spSt)&&s.spCuNat==='y'],
+ ['spCuOrd',['Cónyuge: ¿tiene orden de remoción final?','Spouse: has a final removal order?'],YN,s=>s.fs==='mfj'&&CUASK.includes(s.spSt)&&s.spCuNat==='y'&&(s.spCuPar==='y'||s.spCuProc==='y')],
+ ['decline',['¿Renuncia a cobrar la parte reembolsada? (Schedule 3-A, línea 7)','Waive the refunded portion? (Schedule 3-A, line 7)'],YN]]],
+['Ingresos 2026','2026 income',[
+ ['agi',['AGI (ingreso bruto ajustado)','AGI (adjusted gross income)'],'n'],
+ ['earned',['Ingreso del trabajo (salarios + neto de negocio)','Earned income (wages + net self-employment)'],'n'],
+ ['earnLow',['Ingreso del trabajo del cónyuge que gana menos','Earned income of the lower-earning spouse'],'n',s=>s.fs==='mfj'&&s.careAny==='y'],
+ ['invest',['Ingreso de inversión (0 si no hay)','Investment income (0 if none)'],'n'],
+ ['taxLeft',['Impuesto después de créditos no reembolsables, incluido SE tax (opcional)','Tax after nonrefundable credits, incl. SE tax (optional)'],'n']]],
+['deps'],
+['Cuidado de dependientes','Dependent care',[
+ ['careAny',['¿Pagó cuidado para trabajar o buscar trabajo?','Paid care to work or look for work?'],YN],
+ ['careExp',['Gasto total pagado','Total paid'],'n',s=>s.careAny==='y'],
+ ['careFsa',['Beneficios del empleador excluidos (W-2 casilla 10)','Excluded employer benefits (W-2 box 10)'],'n',s=>s.careAny==='y'],
+ ['careProv',['¿Tiene nombre, dirección y TIN del proveedor?','Have provider name, address and TIN?'],YN,s=>s.careAny==='y'],
+ ['careMfs',['MFS: ¿vivió aparte los últimos 6 meses, su casa fue la de la persona calificada más de medio año y pagó más de la mitad?','MFS: lived apart the last 6 months, home was the qualifying person\'s over half the year and paid over half its cost?'],YN,s=>s.careAny==='y'&&s.fs==='mfs'],
+ ['careRel',['¿Pagó al cónyuge, a un dependiente, a un hijo menor de 19 o al otro padre?','Paid spouse, a dependent, own child under 19, or other parent?'],YN,s=>s.careAny==='y'],
+ ['spDisabled',['¿El cónyuge no puede cuidarse por sí mismo?','Is the spouse unable to self-care?'],YN,s=>s.careAny==='y'&&s.fs==='mfj']]],
+['Educación (un estudiante)','Education (one student)',[
+ ['eduAny',['¿Hubo gastos de educación superior?','Any higher education expenses?'],YN],
+ ['eduExp',['Gastos calificados menos becas','Qualified expenses minus scholarships'],'n',s=>s.eduAny==='y'],
+ ['t1098',['¿Tiene Form 1098-T?','Has Form 1098-T?'],YN,s=>s.eduAny==='y'],
+ ['stuSsn',['¿El estudiante tiene SSN válido?','Does the student have a valid SSN?'],YN,s=>s.eduAny==='y'],
+ ['eduFirst4',['¿No había completado 4 años de universidad al empezar 2026?','Had NOT completed 4 years of college as of early 2026?'],YN,s=>s.eduAny==='y'],
+ ['eduPrior',['¿AOTC reclamado en 3 años anteriores o menos?','AOTC claimed in 3 or fewer prior years?'],YN,s=>s.eduAny==='y'],
+ ['eduHalf',['¿Al menos medio tiempo en un programa con título o credencial?','At least half-time in a degree or credential program?'],YN,s=>s.eduAny==='y'],
+ ['eduDrug',['¿Condena por delito grave de drogas?','Felony drug conviction?'],YN,s=>s.eduAny==='y']]],
+['Adopción (un hijo)','Adoption (one child)',[
+ ['adoptAny',['¿Adoptó o intentó adoptar un hijo?','Adopted or tried to adopt a child?'],YN],
+ ['adoptKind',['Tipo de adopción','Type of adoption'],[['us',['Hijo ciudadano o residente de EE. UU.','US citizen or resident child']],['special',['Con necesidades especiales (determinación estatal o tribal)','Special needs (state or tribal determination)']],['foreign',['Hijo extranjero','Foreign child']]],s=>s.adoptAny==='y'],
+ ['adoptFinal',['¿Cuándo finalizó la adopción?','When was the adoption final?'],[['y26',['En 2026','In 2026']],['before',['Antes de 2026','Before 2026']],['no',['Todavía no','Not yet']]],s=>s.adoptAny==='y'],
+ ['adoptChild',['¿Menor de 18 o incapaz de cuidarse?','Under 18 or unable to self-care?'],YN,s=>s.adoptAny==='y'],
+ ['adoptExcl',['¿Es hijo del cónyuge o hubo subrogación?','Spouse\'s child or surrogacy?'],YN,s=>s.adoptAny==='y'],
+ ['adoptExp',['Gastos que corresponden a 2026, sin reembolsos ni subvenciones','Expenses for 2026, excluding reimbursements and grants'],'n',s=>s.adoptAny==='y'&&!(s.adoptKind==='special'&&s.adoptFinal==='y26')],
+ ['adoptPrior',['Crédito de años anteriores por este hijo (0 si ninguno)','Prior-year credit for this child (0 if none)'],'n',s=>s.adoptAny==='y'],
+ ['adoptTin',['¿Tiene SSN, ATIN o ITIN del menor?','Have the child\'s SSN, ATIN or ITIN?'],YN,s=>s.adoptAny==='y'],
+ ['adoptMfs',['MFS: ¿separado o viviendo aparte los últimos 6 meses, el hijo con él más de medio año y pagó más de la mitad del hogar?','MFS: separated or apart last 6 months, child lived there over half the year and paid over half the home costs?'],YN,s=>s.adoptAny==='y'&&s.fs==='mfs']]],
+['Retiro (Saver\'s Credit)','Retirement (Saver\'s Credit)',[
+ ['contrib',['Aportes del contribuyente en 2026 (0 si no hay)','Taxpayer 2026 contributions (0 if none)'],'n'],
+ ['spContrib',['Aportes del cónyuge','Spouse contributions'],'n',s=>s.fs==='mfj'],
+ ['dist',['Retiros del periodo de prueba (2024 hasta la fecha límite de 2027)','Testing period distributions (2024 to 2027 due date)'],'n'],
+ ['student',['¿El contribuyente fue estudiante de tiempo completo en 5 meses o más?','Full-time student for 5+ months (taxpayer)?'],YN]]],
+['Marketplace (PTC)','Marketplace (PTC)',[
+ ['mkt',['¿Tuvo seguro del Marketplace en 2026?','Had Marketplace coverage in 2026?'],YN],
+ ['size',['Personas en el hogar tributario','People in the tax family'],'n',s=>s.mkt==='y'],
+ ['state',['¿Dónde vive?','Where do they live?'],[['c',['48 estados y DC (incl. TN)','48 states and DC (incl. TN)']],['ak',['Alaska','Alaska']],['hi',['Hawái','Hawaii']]],s=>s.mkt==='y'],
+ ['magi',['Ingreso del hogar para PTC (vacío = AGI)','Household income for PTC (blank = AGI)'],'n',s=>s.mkt==='y'],
+ ['otherCov',['¿Elegible para Medicare, Medicaid o plan asequible del empleador?','Eligible for Medicare, Medicaid or affordable employer plan?'],YN,s=>s.mkt==='y'],
+ ['lawful',['¿La persona cubierta está legalmente presente?','Is the covered person lawfully present?'],YN,s=>s.mkt==='y'],
+ ['abuse',['¿Aplica la excepción por abuso o abandono conyugal?','Domestic abuse or abandonment exception?'],YN,s=>s.mkt==='y'&&s.fs==='mfs']]]];
+const DEP=[
+ ['rel',['Relación con el contribuyente','Relationship to taxpayer'],[['child',['Hijo o hijastro','Child or stepchild']],['foster',['Hijo de crianza colocado por agencia o tribunal','Eligible foster child']],['sibling',['Hermano, medio hermano o hermanastro','Sibling, half or step']],['descendant',['Nieto o sobrino','Grandchild, niece or nephew']],['parent',['Padre o madre','Father or mother']],['grandparent',['Abuelo o bisabuelo','Grandparent']],['stepparent',['Padrastro o madrastra','Stepparent']],['auntuncle',['Tío o tía','Aunt or uncle']],['inlaw',['Suegro, yerno, nuera o cuñado','In-law']],['other',['Otro (primo, pareja, sin parentesco)','Other (cousin, partner, unrelated)']]]],
+ ['age',['Edad al 31/12/2026','Age on 12/31/2026'],'n'],
+ ['tin',['Identificación','ID type'],[['ssn',['SSN válido para trabajar','Work-valid SSN']],['itin',['ITIN','ITIN']],['atin',['ATIN','ATIN']],['none',['Ninguno','None']]]],
+ ['status',['Ciudadanía o residencia','Citizenship or residency'],[['us',['Ciudadano, nacional o residente de EE. UU.','US citizen, national or resident']],['camx',['Residente de México o Canadá','Resident of Mexico or Canada']],['other',['Residente de otro país','Resident of another country']]]],
+ ['months',['¿Vivió con el contribuyente más de medio año?','Lived with taxpayer more than half the year?'],[['more',['Sí','Yes']],['less',['No','No']]]],
+ ['custody',['Padres divorciados o separados: ¿hay Form 8332?','Divorced or separated parents: is there a Form 8332?'],[['none',['No hay 8332: el contribuyente reclama como padre con quien vive el hijo (o los padres viven juntos)','No 8332: taxpayer claims as the parent the child lives with (or parents live together)']],['custodial8332',['Sí: el contribuyente es el custodio y cedió el reclamo al otro padre','Yes: taxpayer is the custodial parent and released the claim to the other parent']],['noncustodial8332',['Sí: el contribuyente es el no custodio y está autorizado a reclamarlo (recibió el 8332)','Yes: taxpayer is the noncustodial parent and is authorized to claim (received the 8332)']]]],
+ ['disabled',['¿Incapacidad total y permanente, o no puede cuidarse?','Permanently disabled or unable to self-care?'],YN],
+ ['student',['¿Estudiante de tiempo completo en 5 meses?','Full-time student for 5 months?'],YN],
+ ['joint',['¿Declara en conjunto (no solo para reembolso)?','Files a joint return (other than refund only)?'],YN],
+ ['married',['¿Está casado al 31/12?','Married on 12/31?'],YN],
+ ['usHome',['¿El hogar compartido estaba en EE. UU.?','Was the shared home in the US?'],YN],
+ ['tiebreak',['¿Otra persona también podría reclamarlo como hijo?','Could another person also claim this child?'],YN],
+ ['tiewin',['¿Gana el contribuyente el desempate? (padre; luego mayor AGI)','Does the taxpayer win the tie-breaker? (parent; then higher AGI)'],YN],
+ ['support',['¿Él mismo cubrió más de la mitad de su manutención?','Did they provide over half of their own support?'],YN],
+ ['psupport',['¿Los dos padres juntos dieron más de la mitad de su manutención?','Did both parents together provide over half the support?'],YN],
+ ['allyear',['¿Vivió en el hogar todo el año (sin violar la ley local)?','Lived in the home all year (not against local law)?'],YN],
+ ['qcOther',['¿Es hijo calificado de otro contribuyente?','Is this another taxpayer\'s qualifying child?'],YN],
+ ['gross',['¿Su ingreso bruto fue menor de $5,300?','Was their gross income under $5,300?'],YN],
+ ['qrSupport',['¿Quién dio más de la mitad de su manutención?','Who provided over half of their support?'],[['tp',['El contribuyente','The taxpayer']],['msa',['Varias personas; el contribuyente más del 10%','Several people; taxpayer over 10%']],['no',['Otra persona o ellos mismos','Someone else or themselves']]]],
+ ['parentHome',['¿Pagó más de la mitad del hogar del padre o madre todo el año?','Paid over half the parent\'s home costs all year?'],YN]];
+const HOH=[
+ ['mar',['Situación marital al 31/12/2026','Marital situation on 12/31/2026'],[['un',['Soltero, divorciado o separado por decreto','Single, divorced or legally separated']],['nra',['Casado con extranjero no residente (sin elección)','Married to a nonresident alien (no election)']],['sep',['Casado, viviendo aparte, declara por separado','Married, living apart, filing separately']],['married',['Casado y conviviendo','Married and living together']]]],
+ ['sp6',['¿El cónyuge vivió en el hogar en los últimos 6 meses?','Did the spouse live in the home in the last 6 months?'],YN],
+ ['cost',['¿Pagó más de la mitad del costo de mantener su hogar?','Paid over half the cost of keeping up the home?'],YN]];
+const NAMES={s3a:['Estatus Schedule 3-A (parte reembolsable)','Schedule 3-A status (refundable portion)'],dep:['¿Quién califica como dependiente?','Who qualifies as a dependent?'],hoh:['Cabeza de familia (HOH)','Head of household (HOH)'],eitc:['Earned Income Tax Credit (EITC)','Earned Income Tax Credit (EITC)'],ctc:['Child Tax Credit / ACTC / Otros dependientes','Child Tax Credit / ACTC / Other dependents'],care:['Cuidado de hijos y dependientes','Child and Dependent Care'],edu:['Educación: AOTC y Lifetime Learning','Education: AOTC and Lifetime Learning'],adopt:['Crédito de adopción','Adoption credit'],saver:["Saver's Credit","Saver's Credit"],ptc:['Premium Tax Credit','Premium Tax Credit']};
+const STATUS={yes:['Elegible (preliminar)','Eligible (preliminary)'],review:['Revisar','Review'],no:['No elegible','Not eligible'],missing:['Faltan datos','Missing data']};
+const $=id=>document.getElementById(id);
+function el(t,a={},...kids){const e=document.createElement(t);for(const k in a){if(k==='text')e.textContent=a[k];else if(k.startsWith('on'))e[k]=a[k];else e.setAttribute(k,a[k]);}e.append(...kids.filter(Boolean));return e;}
+let vis=[],dyn=[];
+function refresh(){const h=hohActive(S)?hohAnalyze(S):null,an=S.deps.map(d=>analyze(d,S));vis.forEach(v=>v.node.hidden=!v.test(h,an));dyn.forEach(x=>x.span.textContent=L(x.f(S)));}
+const update=()=>{refresh();results();};
+function field(obj,def,id,test){
+  const[key,label,type]=def;let c;
+  if(type==='n'){c=el('input',{id,type:'number',min:'0',step:'any',inputmode:'decimal'});c.value=obj[key]??'';c.oninput=()=>{obj[key]=c.value;update();};}
+  else{c=el('select',{id},el('option',{value:'',text:'—'}),...type.map(([v,t])=>el('option',{value:v,text:L(t)})));c.value=obj[key]||'';c.onchange=()=>{obj[key]=c.value;update();};}
+  const fn=typeof label==='function',span=el('span',{text:L(fn?label(S):label)});if(fn)dyn.push({span,f:label});
+  const node=el('label',{for:id},span,c);
+  if(test)vis.push({node,test});
+  return node;
+}
+function form(){
+  const f=$('form'),open={};f.querySelectorAll(':scope>details').forEach(d=>open[d.id]=d.open);f.textContent='';vis=[];dyn=[];
+  SECTIONS.forEach((sec,i)=>{
+    const d=el('details',{id:'sec'+i});d.open=open['sec'+i]??i<4;
+    if(sec[0]==='deps'){
+      d.append(el('summary',{text:L(['Hijos y dependientes','Children and dependents'])+' ('+S.deps.length+')'}));
+      S.deps.forEach((p,j)=>d.append(el('fieldset',{},el('legend',{text:L(['Persona ','Person '])+(j+1)}),
+        el('div',{class:'grid'},...DEP.map(q=>field(p,q,'d'+j+q[0],(h,an)=>an[j].ask.has(q[0])||q[0]==='tin'||!!h?.people[j].ask.has(q[0])))),
+        el('button',{type:'button',class:'ghost',text:L(['Quitar persona ','Remove person '])+(j+1),onclick:()=>{S.deps.splice(j,1);form();results();}}))));
+      d.append(el('button',{type:'button',text:L(['+ Agregar persona','+ Add person']),onclick:()=>{S.deps.push({});form();$('sec'+i).open=true;results();}}));
+    }else d.append(el('summary',{text:L(sec)}),el('div',{class:'grid'},...sec[2].map(q=>field(S,q,q[0],q[3]?()=>q[3](S):null))));
+    f.append(d);
+    if(sec[0]==='deps'){
+      const h=el('details',{id:'hoh'});h.open=open.hoh??true;
+      h.append(el('summary',{text:L(['Entrevista de cabeza de familia (HOH)','Head of household interview'])}),el('div',{class:'grid'},...HOH.map(q=>field(S,q,q[0],x=>!!x?.ask.has(q[0])))));
+      vis.push({node:h,test:x=>!!x});f.append(h);
+    }
+  });
+  refresh();
+}
+const uniq=a=>[...new Map(a.map(x=>[x[0],x])).values()];
+function block(title,items,cls){if(!items.length)return null;return el('div',{class:cls||''},el('h4',{text:L(title)}),el('ul',{},...uniq(items).map(i=>el('li',{text:L(i)}))));}
+const openCards=new Set();
+function results(){
+  const box=$('results');box.textContent='';
+  const list=evaluate(S),li=lossInfo(list,S);
+  if(li)box.append(el('details',{class:'card no',open:''},el('summary',{},el('span',{class:'name',text:L(['Lo que no se cobra','What is not paid'])}),el('span',{class:'sum',text:L(li.label)+': '+li.value})),
+    el('div',{class:'body'},el('table',{},...li.rows.map(a=>el('tr',{},el('td',{text:L(a[0])}),el('td',{class:'v',text:a[1]})))),el('p',{class:'why',text:L(li.note)}))));
+  list.forEach(r=>{
+    const d=el('details',{class:'card '+r.status});d.open=openCards.has(r.id);
+    d.ontoggle=()=>d.open?openCards.add(r.id):openCards.delete(r.id);
+    const main=r.status==='yes'||r.status==='review'?r.amounts[r.lost?r.ri:r.id==='ctc'||r.id==='edu'||r.id==='hoh'||r.id==='adopt'?0:r.amounts.length-1]:null;
+    d.append(el('summary',{},el('span',{class:'name',text:L(NAMES[r.id])}),el('span',{class:'badge',text:L(STATUS[r.status])}),main&&el('span',{class:'sum',text:L(main[0])+': '+main[1]})));
+    d.append(el('div',{class:'body'},
+      block(['Por qué no','Why not'],r.fail),block(['Revisar','Review'],r.review),block(['Falta','Missing'],r.missing),block(['Por verificar','To be verified'],r.verify),
+      r.amounts.length?el('table',{},...r.amounts.map(a=>el('tr',{},el('td',{text:L(a[0])}),el('td',{class:'v',text:a[1]})))):null,
+      block(['Notas','Notes'],r.notes),block(['Planificación','Planning'],r.tips),
+      r.status!=='no'?block(['Documentos a pedir','Documents to request'],r.docs):null,
+      el('div',{},el('h4',{text:L(['Base legal','Legal authority'])}),el('ul',{},...r.law.map(([t,u])=>el('li',{},el('a',{href:u,target:'_blank',rel:'noopener',text:t})))))));
+    box.append(d);
+  });
+}
+function summaryText(){const list=evaluate(S),li=lossInfo(list,S);return (li?L(li.label)+': '+li.value+'\n\n':'')+list.map(r=>L(NAMES[r.id])+': '+L(STATUS[r.status])+'\n'+[...r.fail,...r.review,...r.missing].map(x=>'  - '+L(x)).concat(r.verify.map(x=>'  - '+L(['Por verificar: ','To be verified: '])+L(x))).join('\n')+(r.amounts.length?'\n'+r.amounts.map(a=>'  '+L(a[0])+': '+a[1]).join('\n'):'')).join('\n\n')+'\n\n'+document.querySelector('.disc').textContent;}
+function chrome(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[lang]);
+  $('lang').textContent=lang==='es'?'English':'Español';$('out').hidden=true;
+}
+$('lang').onclick=()=>{lang=lang==='es'?'en':'es';chrome();form();results();};
+$('clear').onclick=()=>{reset();openCards.clear();$('form').textContent='';$('out').hidden=true;form();results();};
+$('copy').onclick=()=>{const t=summaryText(),o=$('out');o.value=t;o.hidden=false;o.select();navigator.clipboard?.writeText(t).catch(()=>{});};
+chrome();form();results();
+</script></body></html>
