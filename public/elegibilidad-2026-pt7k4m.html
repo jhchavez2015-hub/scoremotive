@@ -10,6 +10,7 @@
 header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:14px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 h1{font-size:20px;margin:0}header p{margin:2px 0 0;font-size:13px;opacity:.85}
 button{font:inherit;cursor:pointer;background:var(--gold);color:#14181f;border:0;border-radius:6px;padding:7px 12px}button.ghost{background:none;border:1px solid var(--line);color:var(--mut);margin-top:8px}
+a.btn{font:inherit;background:var(--gold);color:#14181f;border-radius:6px;padding:7px 12px;text-decoration:none}
 .bar{display:flex;gap:8px;flex-wrap:wrap}
 main{max-width:1180px;margin:auto;padding:14px;display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 @media(max-width:860px){main{grid-template-columns:1fr}}
@@ -28,7 +29,7 @@ table{width:100%;border-collapse:collapse;margin-top:8px}td{border-bottom:1px so
 .disc{max-width:1152px;margin:12px auto 0;padding:8px 12px;border:1px solid var(--warn);border-radius:8px;font-size:12px;color:var(--mut)}@media(max-width:1180px){.disc{margin:12px 14px 0}}#out{height:220px;margin-bottom:10px}footer{max-width:1180px;margin:auto;padding:0 14px 24px;font-size:12px;color:var(--mut)}
 </style></head><body>
 <header><div><h1 data-es="Elegibilidad de créditos tributarios" data-en="Tax credit eligibility"></h1><p data-es="Precision Tax &amp; Bookkeeping · Año fiscal 2026 (se declara en 2027)" data-en="Precision Tax &amp; Bookkeeping · Tax year 2026 (filed in 2027)"></p></div>
-<div class="bar"><button id="lang" type="button"></button><button id="copy" type="button" data-es="Copiar resumen" data-en="Copy summary"></button><button id="clear" type="button" data-es="Nuevo cliente" data-en="New client"></button></div></header>
+<div class="bar"><a class="btn" href="/" data-es="Ir a scoremotive" data-en="Go to scoremotive"></a><button id="lang" type="button"></button><button id="copy" type="button" data-es="Copiar resumen" data-en="Copy summary"></button><button id="clear" type="button" data-es="Nuevo cliente" data-en="New client"></button></div></header>
 <p class="disc" data-es="Descargo de responsabilidad: estimación orientativa para uso del preparador. No es asesoría fiscal, legal ni migratoria, ni una determinación oficial de elegibilidad o de estatus. Los montos son aproximados y pueden cambiar; algunas fuentes de 2026 siguen en borrador. Verifica en las fuentes oficiales antes de presentar. Herramienta no afiliada ni aprobada por el IRS. Para temas migratorios, remite al cliente a un abogado de inmigración." data-en="Disclaimer: preliminary estimate for preparer use. It is not tax, legal or immigration advice, nor an official determination of eligibility or status. Amounts are approximate and may change; some 2026 sources are still drafts. Verify with official sources before filing. This tool is not affiliated with or endorsed by the IRS. Refer immigration questions to an immigration attorney."></p>
 <main><section><h2 data-es="Entrevista" data-en="Interview"></h2><div id="form"></div></section>
 <section><h2 data-es="Resultados" data-en="Results"></h2><textarea id="out" hidden readonly aria-label="Resumen / Summary"></textarea><div id="results" aria-live="polite"></div></section></main>
