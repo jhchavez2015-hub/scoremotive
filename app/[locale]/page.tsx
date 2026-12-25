@@ -28,6 +28,12 @@ const content: Record<Locale, {
   eduBadge: string;
   contact: string;
   about: string;
+  guideEyebrow: string;
+  guideTitle: string;
+  guideDesc: string;
+  guideBtn: string;
+  guideArticle: string;
+  guideNote: string;
 }> = {
   en: {
     pill: "Free Tools — Now Available",
@@ -51,6 +57,12 @@ const content: Record<Locale, {
     eduBadge: "Educational Tool",
     contact: "Contact",
     about: "About",
+    guideEyebrow: "New · Tax year 2026",
+    guideTitle: "Is your refund changing for 2026?",
+    guideDesc: "A free guide to see which credits are worth reviewing and why. It does not calculate how much you would get, does not ask for your name or Social Security number, and does not save what you type.",
+    guideBtn: "Check your 2026 tax credits",
+    guideArticle: "Read the article",
+    guideNote: "The guide opens in Spanish; use the “English” button at the top.",
   },
   es: {
     pill: "Herramientas Gratis — Ya Disponibles",
@@ -74,6 +86,12 @@ const content: Record<Locale, {
     eduBadge: "Herramienta Educativa",
     contact: "Contacto",
     about: "Acerca de",
+    guideEyebrow: "Nuevo · Año fiscal 2026",
+    guideTitle: "¿Tu reembolso cambia en 2026?",
+    guideDesc: "Una guía gratuita para ver qué créditos conviene revisar y por qué. No calcula cuánto recibirías, no pide tu nombre ni tu Seguro Social y no guarda lo que escribes.",
+    guideBtn: "Revisa tus créditos de impuestos 2026",
+    guideArticle: "Leer el artículo",
+    guideNote: "",
   },
 };
 
@@ -170,8 +188,32 @@ export default async function Home({
       {/* Header */}
       <Header locale={locale} otherLocale={otherLocale} isEs={isEs} t={t} />
 
+      {/* Guía de créditos 2026 */}
+      <section className="relative z-10 pt-[92px] px-6">
+        <div className="max-w-5xl mx-auto text-center rounded-3xl border border-[rgba(79,124,255,0.4)] bg-gradient-to-br from-[rgba(79,124,255,0.18)] via-[rgba(124,58,237,0.12)] to-[rgba(6,214,160,0.07)] p-6 md:p-10 shadow-[0_0_60px_rgba(79,124,255,0.14)]">
+          <span className="inline-flex items-center gap-2 bg-[rgba(6,214,160,0.1)] border border-[rgba(6,214,160,0.25)] rounded-full px-4 py-1 text-xs font-medium text-[#06d6a0] mb-3.5">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#06d6a0]" />
+            {t.guideEyebrow}
+          </span>
+          <h2 className="text-[clamp(24px,4vw,36px)] font-black tracking-[-1px] leading-[1.1] text-[#f0f2f7] mb-2.5">{t.guideTitle}</h2>
+          <p className="text-[clamp(14px,1.8vw,16px)] text-[#8892a4] font-light leading-relaxed max-w-xl mx-auto mb-5">{t.guideDesc}</p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a href="/creditos-2026.html" className="inline-flex items-center gap-2.5 bg-gradient-to-r from-[#4f7cff] to-[#7c3aed] text-white px-8 py-4 rounded-2xl text-base font-bold shadow-[0_8px_30px_rgba(79,124,255,0.35)] hover:opacity-90 transition-all">
+              {t.guideBtn}
+              <svg className="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href={`/${locale}/blog/refundable-tax-credits-2026`} className="inline-flex items-center gap-2 border border-[rgba(79,124,255,0.4)] text-[#a9c0ff] hover:bg-[rgba(79,124,255,0.1)] px-6 py-3.5 rounded-2xl text-[15px] font-semibold transition-all">
+              {t.guideArticle}
+            </a>
+          </div>
+          {t.guideNote && <p className="text-xs text-[#8892a4] mt-4">{t.guideNote}</p>}
+        </div>
+      </section>
+
       {/* Hero */}
-      <section className="relative z-10 pt-40 pb-24 text-center px-6">
+      <section className="relative z-10 pt-14 pb-24 text-center px-6">
         <div className="max-w-4xl mx-auto">
           <Link href={`/${locale}/tools`} className="inline-flex items-center gap-2 bg-[rgba(79,124,255,0.08)] hover:bg-[rgba(79,124,255,0.14)] border border-[rgba(79,124,255,0.2)] rounded-full px-4 py-1.5 text-xs font-medium text-[#7ba7ff] mb-8 transition-colors">
             <span className="w-1.5 h-1.5 rounded-full bg-[#06d6a0] animate-pulse" />

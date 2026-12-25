@@ -21,16 +21,16 @@ const content: Record<Locale, {
     tag: "Taxes",
     readTime: "8 min read",
     notice: "This article is for information only. It is not tax or immigration advice.",
-    dateLine: "Published: [date] · Last updated: December 25, 2026",
+    dateLine: "Published: December 25, 2026 · Last updated: December 25, 2026",
     toolsLabel: "Tools",
   },
   es: {
     title: "¿Quién podría recibir la parte reembolsable de sus créditos en 2026?",
     description: "Qué cambió en 2026 para los créditos EITC, ACTC, AOTC y de adopción, quién podría recibir la parte reembolsable y cómo revisar tu caso antes de declarar.",
-    tag: "Impuestos",
+    tag: "Taxes",
     readTime: "8 min lectura",
     notice: "Este artículo es solo informativo. No es asesoría fiscal ni migratoria.",
-    dateLine: "Publicado: [fecha] · Última actualización: 25 de diciembre de 2026",
+    dateLine: "Publicado: 25 de diciembre de 2026 · Última actualización: 25 de diciembre de 2026",
     toolsLabel: "Herramientas",
   },
 };
@@ -87,12 +87,13 @@ export default async function RefundableCredits2026Page({
   const baseUrl = "https://scoremotive.com";
   const url = `${baseUrl}/${locale}/blog/${SLUG}`;
 
-  // Las fechas (datePublished y dateModified) se agregan en la etapa 3, al publicar.
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: t.title,
     description: t.description,
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
     inLanguage: locale,
     publisher: { "@type": "Organization", name: SITE_NAME },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
@@ -121,7 +122,7 @@ export default async function RefundableCredits2026Page({
             <span className="text-[10px] font-medium uppercase tracking-[1px] px-2.5 py-1 rounded-full bg-[rgba(245,158,11,0.1)] text-[#f59e0b]">
               {t.tag}
             </span>
-            <span className="text-[11px] text-[#8892a4]">{isEs ? "[fecha]" : "[date]"} · {t.readTime}</span>
+            <span className="text-[11px] text-[#8892a4]">{isEs ? "25 de diciembre de 2026" : "December 25, 2026"} · {t.readTime}</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-black tracking-[-1px] leading-tight mb-4">
             {t.title}
