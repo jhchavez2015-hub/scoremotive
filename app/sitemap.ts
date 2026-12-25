@@ -50,6 +50,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entry('/about', '2026-06-11', 'monthly', 0.6),
     ...entry('/legal', '2026-06-11', 'yearly', 0.4),
     ...entry('/glossary', today, 'monthly', 0.7),
+    // Guía estática de créditos 2026 (archivo en public/, sin versión por idioma en la ruta).
+    { url: `${baseUrl}/creditos-2026.html`, lastModified: '2026-12-25', changeFrequency: 'monthly', priority: 0.8 },
     ...blogPosts.flatMap((post) =>
       entry(`/blog/${post.slug}`, parsePostDate(post.date), 'monthly', 0.8)
     ),

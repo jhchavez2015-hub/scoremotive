@@ -16,6 +16,19 @@ export type PostMeta = {
 
 export const blogPosts: PostMeta[] = [
   {
+    slug: "refundable-tax-credits-2026",
+    titleEn: "Who may receive the refundable part of their 2026 tax credits?",
+    titleEs: "¿Quién podría recibir la parte reembolsable de sus créditos en 2026?",
+    descEn: "What changed in 2026 for the EITC, ACTC, AOTC and adoption credits, who may receive the refundable part, and how to review your case before you file.",
+    descEs: "Qué cambió en 2026 para los créditos EITC, ACTC, AOTC y de adopción, quién podría recibir la parte reembolsable y cómo revisar tu caso antes de declarar.",
+    date: "December 2026",
+    readTime: "8 min",
+    tag: "Taxes",
+    tagColor: "rgba(245,158,11,0.1)",
+    tagText: "#f59e0b",
+    category: "taxes",
+  },
+  {
     slug: "fico-8-vs-fico-10t",
     titleEn: "FICO 8 vs FICO 10T: What's the Difference and Why It Matters",
     titleEs: "FICO 8 vs FICO 10T: Cuál es la Diferencia y Por Qué Importa",
