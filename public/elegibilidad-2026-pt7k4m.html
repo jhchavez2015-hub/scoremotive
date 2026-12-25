@@ -427,9 +427,9 @@ function edu(s,x){
   ask(r,s.stuSsn,'n','El estudiante dependiente no tiene SSN válido.','Dependent student lacks a valid SSN.','¿El estudiante tiene SSN válido? (Sí si eres tú)','Does the student have a valid SSN? (Yes if it is the taxpayer)');
   ask(r,s.t1098,'n','Sin Form 1098-T (revisa las excepciones de las instrucciones).','No Form 1098-T (check the exceptions in the instructions).','¿Tiene Form 1098-T?','Has Form 1098-T?');
   if(x.agi!=null&&x.agi>=(x.joint?180000:90000))r.fail.push(['MAGI en o sobre el límite.','MAGI at or above the limit.']);
-  const aq=[s.eduFirst4,s.eduPrior,s.eduHalf,s.eduDrug];
+  const aq=[s.eduDone4,s.eduPrior,s.eduHalf,s.eduDrug];
   let aotc=null;
-  if(aq.every(Boolean))aotc=s.eduFirst4==='y'&&s.eduPrior==='y'&&s.eduHalf==='y'&&s.eduDrug==='n';
+  if(aq.every(Boolean))aotc=s.eduDone4==='n'&&s.eduPrior==='y'&&s.eduHalf==='y'&&s.eduDrug==='n';
   return eduSplit(r,s,x,aotc);
 }
 function eduSplit(r,s,x,aotc){
@@ -547,7 +547,7 @@ function tinCheck(r,s){
     if(r.status==='yes')r.status='review';});
   return r;
 }
-const MULTI={eduAny:{list:'students',name:['Estudiante','Student'],add:['+ Agregar otro estudiante','+ Add another student'],keys:['eduExp','t1098','stuSsn','eduFirst4','eduPrior','eduHalf','eduDrug']},
+const MULTI={eduAny:{list:'students',name:['Estudiante','Student'],add:['+ Agregar otro estudiante','+ Add another student'],keys:['eduExp','t1098','stuSsn','eduDone4','eduPrior','eduHalf','eduDrug']},
   adoptAny:{list:'adopts',name:['Hijo adoptado','Adopted child'],add:['+ Agregar otro hijo adoptado','+ Add another adopted child'],keys:['adoptKind','adoptFinal','adoptChild','adoptExcl','adoptExp','adoptPrior','adoptTin']}};
 const overlay=(s,e,keys)=>new Proxy({},{get:(_,k)=>keys.includes(k)?(e[k]??''):s[k]});
 const entries=(s,any)=>s[any]==='y'?[s,...(s[MULTI[any].list]||[]).map(e=>overlay(s,e,MULTI[any].keys))]:[s];
@@ -651,13 +651,13 @@ const SECTIONS=[
  ['careProv',['¿Tiene nombre, dirección y TIN del proveedor?','Have provider name, address and TIN?'],YN,s=>s.careAny==='y'],
  ['careMfs',['MFS: ¿vivió aparte los últimos 6 meses, su casa fue la de la persona calificada más de medio año y pagó más de la mitad?','MFS: lived apart the last 6 months, home was the qualifying person\'s over half the year and paid over half its cost?'],YN,s=>s.careAny==='y'&&s.fs==='mfs'],
  ['careRel',['¿Pagó al cónyuge, a un dependiente, a un hijo menor de 19 o al otro padre?','Paid spouse, a dependent, own child under 19, or other parent?'],YN,s=>s.careAny==='y'],
- ['spDisabled',['¿El cónyuge no puede cuidarse por sí mismo?','Is the spouse unable to self-care?'],YN,s=>s.careAny==='y'&&s.fs==='mfj']]],
+ ['spDisabled',['¿El cónyuge está incapacitado para cuidarse por sí mismo?','Is the spouse incapable of self-care?'],YN,s=>s.careAny==='y'&&s.fs==='mfj']]],
 ['Educación','Education',[
  ['eduAny',['¿Hubo gastos de educación superior?','Any higher education expenses?'],YN],
  ['eduExp',['Gastos calificados menos becas','Qualified expenses minus scholarships'],'n',s=>s.eduAny==='y'],
  ['t1098',['¿Tiene Form 1098-T?','Has Form 1098-T?'],YN,s=>s.eduAny==='y'],
  ['stuSsn',['¿El estudiante tiene SSN válido?','Does the student have a valid SSN?'],YN,s=>s.eduAny==='y'],
- ['eduFirst4',['¿No había completado 4 años de universidad al empezar 2026?','Had NOT completed 4 years of college as of early 2026?'],YN,s=>s.eduAny==='y'],
+ ['eduDone4',['¿Ya había completado 4 años de universidad antes de 2026?','Had they already completed 4 years of college before 2026?'],YN,s=>s.eduAny==='y'],
  ['eduPrior',['¿AOTC reclamado en 3 años anteriores o menos?','AOTC claimed in 3 or fewer prior years?'],YN,s=>s.eduAny==='y'],
  ['eduHalf',['¿Al menos medio tiempo en un programa con título o credencial?','At least half-time in a degree or credential program?'],YN,s=>s.eduAny==='y'],
  ['eduDrug',['¿Condena por delito grave de drogas?','Felony drug conviction?'],YN,s=>s.eduAny==='y']]],
@@ -683,7 +683,7 @@ const SECTIONS=[
  ['magi',['Ingreso del hogar para PTC (vacío = AGI)','Household income for PTC (blank = AGI)'],'n',s=>s.mkt==='y'],
  ['otherCov',['¿Elegible para Medicare, Medicaid o plan asequible del empleador?','Eligible for Medicare, Medicaid or affordable employer plan?'],YN,s=>s.mkt==='y'],
  ['premPaid',['¿Las primas de al menos un mes están pagadas (o lo estarán antes de la fecha límite original)?','Premiums for at least one month paid (or will be by the original due date)?'],YN,s=>s.mkt==='y'],
- ['sepInc',['¿Se inscribió en un periodo especial solo por su nivel de ingreso, sin un cambio de vida?','Enrolled in a special period only because of income level, with no life change?'],YN,s=>s.mkt==='y'],
+ ['sepInc',['¿Se inscribió en un periodo especial solo por su nivel de ingreso?','Enrolled in a special period only because of income level?'],YN,s=>s.mkt==='y',['Si hubo un cambio de vida (mudanza, matrimonio, nacimiento o pérdida de cobertura), contesta No.','If there was a life change (move, marriage, birth or loss of coverage), answer No.']],
  ['lawful',['¿La persona cubierta está legalmente presente?','Is the covered person lawfully present?'],YN,s=>s.mkt==='y'],
  ['abuse',['¿Aplica la excepción por abuso o abandono conyugal?','Domestic abuse or abandonment exception?'],YN,s=>s.mkt==='y'&&s.fs==='mfs']]]];
 const DEP=[
@@ -695,14 +695,14 @@ const DEP=[
  ['custody',['Padres divorciados o separados: ¿hay Form 8332?','Divorced or separated parents: is there a Form 8332?'],[['none',['No hay 8332: el contribuyente reclama como padre con quien vive el hijo (o los padres viven juntos)','No 8332: taxpayer claims as the parent the child lives with (or parents live together)']],['custodial8332',['Sí: el contribuyente es el custodio y cedió el reclamo al otro padre','Yes: taxpayer is the custodial parent and released the claim to the other parent']],['noncustodial8332',['Sí: el contribuyente es el no custodio y está autorizado a reclamarlo (recibió el 8332)','Yes: taxpayer is the noncustodial parent and is authorized to claim (received the 8332)']]]],
  ['disabled',['¿Incapacidad total y permanente, o no puede cuidarse?','Permanently disabled or unable to self-care?'],YN],
  ['student',['¿Estudiante de tiempo completo en 5 meses?','Full-time student for 5 months?'],YN],
- ['joint',['¿Declara en conjunto (no solo para reembolso)?','Files a joint return (other than refund only)?'],YN],
+ ['joint',['¿Presenta declaración conjunta con su cónyuge?','Files a joint return with a spouse?'],YN,null,['Si la presenta solo para recuperar impuestos retenidos, contesta No.','If filed only to get withheld tax back, answer No.']],
  ['married',['¿Está casado al 31/12?','Married on 12/31?'],YN],
  ['usHome',['¿El hogar compartido estaba en EE. UU.?','Was the shared home in the US?'],YN],
  ['tiebreak',['¿Otra persona también podría reclamarlo como hijo?','Could another person also claim this child?'],YN],
  ['tiewin',['¿Gana el contribuyente el desempate? (padre; luego mayor AGI)','Does the taxpayer win the tie-breaker? (parent; then higher AGI)'],YN],
  ['support',['¿Él mismo cubrió más de la mitad de su manutención?','Did they provide over half of their own support?'],YN],
  ['psupport',['¿Los dos padres juntos dieron más de la mitad de su manutención?','Did both parents together provide over half the support?'],YN],
- ['allyear',['¿Vivió en el hogar todo el año (sin violar la ley local)?','Lived in the home all year (not against local law)?'],YN],
+ ['allyear',['¿Vivió en el hogar todo el año?','Lived in the home all year?'],YN,null,['Si la relación con esa persona viola la ley local, contesta No.','If the relationship with this person violates local law, answer No.']],
  ['qcOther',['¿Es hijo calificado de otro contribuyente?','Is this another taxpayer\'s qualifying child?'],YN],
  ['gross',['¿Su ingreso bruto fue menor de $5,300?','Was their gross income under $5,300?'],YN],
  ['qrSupport',['¿Quién dio más de la mitad de su manutención?','Who provided over half of their support?'],[['tp',['El contribuyente','The taxpayer']],['msa',['Varias personas; el contribuyente más del 10%','Several people; taxpayer over 10%']],['no',['Otra persona o ellos mismos','Someone else or themselves']]]],
