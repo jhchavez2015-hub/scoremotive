@@ -362,7 +362,7 @@ function addVerify(r,s){
   }
   if(r.id==='eitc')v('El monto se calcula por tramos de $50, como la tabla EIC de la Pub. 596 (2026). Confirma con la tabla al preparar la declaración.','The amount is computed in $50 bands, like the EIC Table in Pub. 596 (2026). Confirm with the table when preparing the return.');
   if(r.id==='actc')v('Schedule 8812 en borrador. La app no calcula el método alterno de ACTC para 3 o más hijos.','Schedule 8812 is a draft. The app does not compute the alternative ACTC method for 3+ children.');
-    if(r.id==='aotc'&&r.status!=='no')v('Form 8863 en borrador: confirma las excepciones del 1098-T.','Form 8863 is a draft: confirm the 1098-T exceptions.');
+    if(r.id==='aotc'&&r.status!=='no')v('Instrucciones del Form 8863 de 2026 en borrador: confirma las excepciones del 1098-T.','The 2026 Form 8863 instructions are a draft: confirm the 1098-T exceptions.');
   if((r.id==='aotc'||r.id==='llc')&&r.status!=='no'&&s.fs==='mfj'&&[s.tin,s.spTin].includes('itin'))v('Cónyuge estudiante sin SSN: según el borrador de las instrucciones del Form 8863 (2026) basta con que el otro cónyuge tenga SSN válido.','Student spouse without an SSN: under the draft 2026 Form 8863 instructions it is enough that the other spouse has a valid SSN.');
   if(r.id==='ptc')v('Form 8962 en borrador. La contribución esperada es aproximada (interpolación).','Form 8962 is a draft. The expected contribution is approximate (interpolation).');
   if(r.id==='dep'||r.id==='hoh')v('La Pub. 501 de 2026 no está disponible (el borrador revisado es de 2025). El límite de $5,300 sí está confirmado en Rev. Proc. 2025-32.','The 2026 Pub. 501 is not available (the draft reviewed is for 2025). The $5,300 limit is confirmed in Rev. Proc. 2025-32.');
@@ -525,7 +525,7 @@ function u24(s){
   if(s.age==='')return{dep,miss:[['edad del contribuyente al 31/12/2026 (sección Contribuyente)','taxpayer age on 12/31/2026 (Taxpayer section)']]};
   const age=num(s.age);
   if(age>=24)return{dep};
-  const half=[({y:'n',n:'y'})[s.stuHalf]||'','si el ingreso del trabajo del contribuyente fue menos de la mitad de su sustento','whether the taxpayer\'s earned income was less than half of support'];
+  const half=[({y:'n',n:'y'})[s.stuHalf]||'','si el ingreso del trabajo del contribuyente fue mayor que la mitad de su sustento','whether the taxpayer\'s earned income was more than half of support'];
   const conds=age<18?[]:age===18?[half]:[[s.student,'si el contribuyente estudió a tiempo completo al menos 5 meses (sección Contribuyente)','whether the taxpayer was a full-time student for 5 months (Taxpayer section)'],half];
   conds.push([s.stuParent,'si vive al menos uno de los padres del contribuyente','whether at least one of the taxpayer\'s parents is alive']);
   if(conds.some(c=>c[0]==='n'))return{dep};
@@ -543,7 +543,7 @@ function stuSsnOf(s){
 function claimed(r,s,es,en){if(need(r,s.isDep,'¿Puede otro reclamarlo?','Can someone else claim them?')&&s.isDep==='y')ask(r,s.depTaken,'y',es,en,'¿Esa persona lo reclama?','Does that person claim them?');}
 function edu(s,x){
   const r=Res('edu');common(r,s);if(s.eduAny==='y')exclNeed(r,s);
-  r.law=[['IRC §25A','https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc'],['Instr. Form 8863 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8863--dft.pdf']];
+  r.law=[['IRC §25A','https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc'],['IRC §1(g)','https://www.law.cornell.edu/uscode/text/26/1'],['Form 8863 (2026)','https://www.irs.gov/pub/irs-pdf/f8863.pdf'],['Instr. Form 8863 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8863--dft.pdf']];
   r.docs=[['Form 1098-T','Form 1098-T'],['EIN de la institución (AOTC)','School EIN (AOTC)'],['Recibos de matrícula y materiales; becas','Tuition and materials receipts; scholarships'],['Form 8863; Form 8867 si es AOTC','Form 8863; Form 8867 for AOTC']];
   ask(r,s.eduAny,'n','No hay gastos de educación superior.','No higher education expenses.','¿Hubo gastos de educación superior?','Any higher education expenses?');
   if(s.eduAny==='n')return eduSplit(r,s,x,undefined);
@@ -584,7 +584,7 @@ function eduSplit(r,s,x,aotc){
   const tip=['Los gastos pagados en 2026 para un periodo que empieza en enero a marzo de 2027 cuentan en 2026. Elegir cuándo pagar permite planificar.','Amounts paid in 2026 for a term starting January to March 2027 count in 2026, so payment timing can be planned.'];
   a.tips.push(tip);l.tips.push(tip);
   if(aotc&&!a.fail.length){
-    const u=u24(s),cite=['Regla de IRC §25A(i), según el borrador de las instrucciones del Form 8863 (2026), línea 7. Confirma con la versión final.','Rule under IRC §25A(i), per the draft 2026 Form 8863 instructions, line 7. Confirm with the final version.'];
+    const u=u24(s),cite=['Regla de la ley (IRC §§25A(i) y 1(g)) y del Form 8863 de 2026, línea 7. Las instrucciones de 2026 siguen en borrador: confirma con la versión final.','Rule under the law (IRC §§25A(i) and 1(g)) and the 2026 Form 8863, line 7. The 2026 instructions are still a draft: confirm with the final version.'];
     const say=n=>{a.notes.push(n);a.sumNotes.push(n);};
     if(u.dep&&!u.blocked){say(['El estudiante es un dependiente: el crédito lo toma quien lo reclama y el estudiante no puede reclamar su propio AOTC. La parte reembolsable depende del AGI de quien reclama y de la regla de estatus (Schedule 3-A).','The student is a dependent: whoever claims them takes the credit and the student cannot claim their own AOTC. The refundable part depends on the claimant\'s AGI and the status rule (Schedule 3-A).']);}
     if(u.blocked){
@@ -971,7 +971,7 @@ const SECTIONS=[
  ['eduProg',['¿Estudiaba en un programa para obtener un título, certificado u otra credencial?','Was the student in a program leading to a degree, certificate or other credential?'],YN,s=>s.eduAny==='y'],
  ['eduHalf',['¿Llevó al menos medio tiempo en algún periodo que empezó en 2026?','At least half-time in any period that started in 2026?'],YN,s=>s.eduAny==='y',['Basta un semestre o trimestre. La escuela define qué es medio tiempo: es la casilla 8 del Form 1098-T.','One semester or quarter is enough. The school defines half-time: it is box 8 of Form 1098-T.']],
  ['eduDrug',['¿Condena por delito grave de drogas?','Felony drug conviction?'],YN,s=>s.eduAny==='y'],
- ['stuHalf',['¿Lo que el contribuyente ganó trabajando en 2026 fue igual o mayor que la mitad del costo de su sustento?','Was what the taxpayer earned from work in 2026 equal to or more than half the cost of their support?'],[['y',['Sí','Yes']],['n',['No','No']],['u',['No sé','Not sure']]],s=>s.eduAny==='y'&&u24Ask(s),['Suma lo que costó mantenerlo en el año, lo pagara quien lo pagara: comida, vivienda, ropa, gastos médicos y educación. Ejemplo: si costó $20,000 y ganó $10,000 o más, es Sí. Si estudió a tiempo completo, no cuentes las becas como sustento.','Add up what it cost to support them for the year, whoever paid: food, housing, clothing, medical and education. Example: if it cost $20,000 and they earned $10,000 or more, it is Yes. If a full-time student, do not count scholarships as support.']],
+ ['stuHalf',['¿Lo que el contribuyente ganó trabajando en 2026 fue mayor que la mitad del costo de su sustento?','Was what the taxpayer earned from work in 2026 more than half the cost of their support?'],[['y',['Sí','Yes']],['n',['No','No']],['u',['No sé','Not sure']]],s=>s.eduAny==='y'&&u24Ask(s),['Suma lo que costó mantenerlo en el año, lo pagara quien lo pagara: comida, vivienda, ropa, gastos médicos y educación. Ejemplo: si costó $20,000 y ganó más de $10,000, es Sí. Si estudió a tiempo completo, no cuentes las becas como sustento.','Add up what it cost to support them for the year, whoever paid: food, housing, clothing, medical and education. Example: if it cost $20,000 and they earned more than $10,000, it is Yes. If a full-time student, do not count scholarships as support.']],
  ['stuParent',['¿Vivía al menos uno de los padres del contribuyente al 31/12/2026?','Was at least one of the taxpayer\'s parents alive on 12/31/2026?'],YN,s=>s.eduAny==='y'&&u24Ask(s)]]],
 ['Adopción','Adoption',[
  ['adoptAny',['¿Adoptó o intentó adoptar un hijo?','Adopted or tried to adopt a child?'],YN],
