@@ -17,7 +17,7 @@ main{max-width:1180px;margin:auto;padding:14px;display:grid;gap:16px;grid-templa
 h2{font-size:16px;color:var(--head);margin:0 0 8px}
 details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px;padding:0 12px}
 summary{cursor:pointer;padding:11px 0;font-weight:700;color:var(--head)}details[open]{padding-bottom:12px}
-.why{font-size:13px;margin:8px 0 0;color:var(--mut)}label[hidden],details[hidden]{display:none}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.hint{font-size:12px;color:var(--mut);opacity:.85;margin-bottom:auto}.why{font-size:13px;margin:8px 0 0;color:var(--mut)}label[hidden],details[hidden]{display:none}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 label{display:flex;flex-direction:column;justify-content:space-between;gap:4px;font-size:13px;color:var(--mut)}
 input,select,textarea{font:inherit;width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 10px}legend{font-weight:700}
@@ -27,13 +27,20 @@ fieldset{border:1px solid var(--line);border-radius:8px;margin:0 0 10px}legend{f
 h4{margin:10px 0 3px;font-size:13px;color:var(--head)}ul{margin:0;padding-left:18px}a{color:var(--head);overflow-wrap:anywhere}
 table{width:100%;border-collapse:collapse;margin-top:8px}td{border-bottom:1px solid var(--line);padding:4px 0}td.v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 .disc{max-width:1152px;margin:12px auto 0;padding:8px 12px;border:1px solid var(--warn);border-radius:8px;font-size:12px;color:var(--mut)}@media(max-width:1180px){.disc{margin:12px 14px 0}}#out{height:220px;margin-bottom:10px}footer{max-width:1180px;margin:auto;padding:0 14px 24px;font-size:12px;color:var(--mut)}
+.advice{margin:0 0 10px;padding:10px 12px;border:2px solid var(--warn);border-radius:8px;font-weight:700}
+.grp{margin:18px 0 8px}
+.partial{margin:10px 0;padding:10px 12px;border:2px solid var(--warn);border-radius:8px}
+.partial strong{display:block}
+.disc+.partial{max-width:1152px;margin:12px auto 0}
+@media (max-width:1180px){.disc+.partial{margin:12px 14px 0}}
 </style></head><body>
 <header><div><h1 data-es="Elegibilidad de créditos tributarios" data-en="Tax credit eligibility"></h1><p data-es="Precision Tax &amp; Bookkeeping · Año fiscal 2026 (se declara en 2027)" data-en="Precision Tax &amp; Bookkeeping · Tax year 2026 (filed in 2027)"></p></div>
 <div class="bar"><a class="btn" href="/" data-es="Ir a scoremotive" data-en="Go to scoremotive"></a><button id="lang" type="button"></button><button id="copy" type="button" data-es="Copiar resumen" data-en="Copy summary"></button><button id="clear" type="button" data-es="Nuevo cliente" data-en="New client"></button></div></header>
-<p class="disc" data-es="Descargo de responsabilidad: estimación orientativa para uso del preparador. No es asesoría fiscal, legal ni migratoria, ni una determinación oficial de elegibilidad o de estatus. Los montos son aproximados y pueden cambiar; algunas fuentes de 2026 siguen en borrador. Verifica en las fuentes oficiales antes de presentar. Herramienta no afiliada ni aprobada por el IRS. Para temas migratorios, remite al cliente a un abogado de inmigración." data-en="Disclaimer: preliminary estimate for preparer use. It is not tax, legal or immigration advice, nor an official determination of eligibility or status. Amounts are approximate and may change; some 2026 sources are still drafts. Verify with official sources before filing. This tool is not affiliated with or endorsed by the IRS. Refer immigration questions to an immigration attorney."></p>
+<p class="disc" data-es="ESTOS NO SON TODOS LOS CRÉDITOS DISPONIBLES. Descargo de responsabilidad: estimación orientativa para uso del preparador. No es asesoría fiscal, legal ni migratoria, ni una determinación oficial de elegibilidad o de estatus. Los montos son aproximados y pueden cambiar; algunas fuentes de 2026 siguen en borrador. Verifica en las fuentes oficiales antes de presentar. Herramienta no afiliada ni aprobada por el IRS. Para temas migratorios, remite al cliente a un abogado de inmigración." data-en="THESE ARE NOT ALL THE AVAILABLE CREDITS. Disclaimer: preliminary estimate for preparer use. It is not tax, legal or immigration advice, nor an official determination of eligibility or status. Amounts are approximate and may change; some 2026 sources are still drafts. Verify with official sources before filing. This tool is not affiliated with or endorsed by the IRS. Refer immigration questions to an immigration attorney."></p>
+<p class="partial"><strong data-es="Estos no son todos los créditos disponibles." data-en="These are not all the available credits."></strong> <span data-es="Esta herramienta revisa solo algunos. Puede haber otros créditos y deducciones que apliquen, aunque no aparezcan aquí." data-en="This tool reviews only some of them. Other credits and deductions may apply even if they are not shown here."></span> <a href="https://www.irs.gov/credits-and-deductions-for-individuals" target="_blank" rel="noopener" data-es="Ver créditos y deducciones en IRS.gov" data-en="See credits and deductions on IRS.gov"></a></p>
 <main><section><h2 data-es="Entrevista" data-en="Interview"></h2><div id="form"></div></section>
-<section><h2 data-es="Resultados" data-en="Results"></h2><textarea id="out" hidden readonly aria-label="Resumen / Summary"></textarea><div id="results" aria-live="polite"></div></section></main>
-<footer><p data-es="Herramienta de apoyo para el preparador. No sustituye el Form 8867 ni la diligencia debida (IRC §6695(g): $665 por cada falta en declaraciones presentadas en 2027), ni revisar las instrucciones finales. La regla de estatus es final (T.D. 10064), pero Schedule 3-A y otras fuentes de 2026 eran borradores. No pide nombres ni números de identificación y no guarda lo que escribes." data-en="Preparer support tool. It does not replace Form 8867 or due diligence (IRC §6695(g): $665 per failure on returns filed in 2027), or checking final instructions. The status rule is final (T.D. 10064), but Schedule 3-A and other 2026 sources were drafts. It asks for no names or ID numbers and does not save what you type."></p></footer>
+<section><h2 data-es="Resultados" data-en="Results"></h2><p class="advice" data-es="Antes de presentar la declaración, revisa cada caso: confirma las respuestas, el estatus y los documentos." data-en="Before filing the return, review each case: confirm the answers, the status and the documents."></p><textarea id="out" hidden readonly aria-label="Resumen / Summary"></textarea><div id="results" aria-live="polite"></div><p class="partial"><strong data-es="Estos no son todos los créditos disponibles." data-en="These are not all the available credits."></strong> <span data-es="Esta herramienta revisa solo algunos. Puede haber otros créditos y deducciones que apliquen, aunque no aparezcan aquí." data-en="This tool reviews only some of them. Other credits and deductions may apply even if they are not shown here."></span> <a href="https://www.irs.gov/credits-and-deductions-for-individuals" target="_blank" rel="noopener" data-es="Ver créditos y deducciones en IRS.gov" data-en="See credits and deductions on IRS.gov"></a></p></section></main>
+<footer><p data-es="Herramienta de apoyo para el preparador. No sustituye el Form 8867 ni la diligencia debida (IRC §6695(g): $665 por cada falta en declaraciones presentadas en 2027), ni revisar las instrucciones finales. La regla de estatus es final y se publicó el 23 dic 2026 (T.D. 10064), pero Schedule 3-A y otras fuentes de 2026 eran borradores. No pide nombres ni números de identificación y no guarda lo que escribes." data-en="Preparer support tool. It does not replace Form 8867 or due diligence (IRC §6695(g): $665 per failure on returns filed in 2027), or checking final instructions. The status rule is final and was published on Dec 23, 2026 (T.D. 10064), but Schedule 3-A and other 2026 sources were drafts. It asks for no names or ID numbers and does not save what you type."></p></footer>
 <script>
 /* Reglas año fiscal 2026. Cada texto es [es, en]. */
 const EITC={0:{eia:8680,max:664,s:[10860,19540],j:[18140,26820]},1:{eia:13020,max:4427,s:[23890,51593],j:[31160,58863]},2:{eia:18290,max:7316,s:[23890,58629],j:[31160,65899]},3:{eia:18290,max:8231,s:[23890,62974],j:[31160,70244]}};
@@ -224,22 +231,29 @@ function status3a(s){const r=Res('s3a'),{k,p}=s3a(s);
   r.law=[['8 U.S.C. §1641(b) y (c)','https://www.law.cornell.edu/uscode/text/8/1641'],['Reglamento final / Final rule T.D. 10064','https://www.federalregister.gov/d/2026-26208'],['USCIS: Cuban-Haitian Entrants','https://www.uscis.gov/save/resources/information-for-save-users-cuban-haitian-entrants'],['Schedule 3-A (borrador / draft)','https://www.irs.gov/pub/irs-dft/f1040s3a--dft.pdf']];
   p.forEach(x=>{if(!x.c)return;r.notes.push(x.c[1]);if(x.c[3])r.docs.push(x.c[3]);});
   if(k==='q')r.notes.push(['Línea 8 del Schedule 3-A: "Sí" (preliminar).'+(s.fs==='mfj'?' En conjunta basta con un cónyuge.':''),'Schedule 3-A line 8: "Yes" (preliminary).'+(s.fs==='mfj'?' On a joint return one spouse is enough.':'')]);
-  if(k==='n')r.fail.push(['No es "qualified alien": no recibe la parte reembolsada. El crédito sí puede reducir el impuesto.','Not a qualified alien: the refunded portion is not paid. The credit can still reduce tax.']);
+  if(k==='n')r.fail.push(['No es "qualified alien": no recibe la parte reembolsada (tampoco se aplica a deudas). El crédito sí puede reducir el impuesto.','Not a qualified alien: the refunded portion is not paid (nor applied to debts). The credit can still reduce tax.']);
   if(p.some(y=>y.c&&y.c[0]==='cuhait'))r.notes.push(['Entrante cubano o haitiano (guía de USCIS, no del IRS): sin orden de remoción final y además parole recibido sin otro estatus, o en remoción, o con asilo pendiente. Por verificar: un parole vencido podría contar, pero la guía no lo dice expresamente.','Cuban or Haitian entrant (USCIS guidance, not IRS): no final removal order and either was paroled with no other status, is in removal proceedings, or has asylum pending. To be verified: expired parole may count, but the guidance does not say so expressly.']);
   if(p.some(y=>y.c&&y.c[0]==='parole1'))r.notes.push(['El parole debe seguir vigente al presentar. Uno ya vencido no cuenta por sí solo (salvo que encaje en otra categoría, como entrante cubano o haitiano).','Parole must still be current when filing. Expired parole does not count on its own (unless another category applies, such as Cuban or Haitian entrant).']);
   r.notes.push(['Para cualquier duda de estatus migratorio, remite al cliente a un abogado de inmigración antes de firmar la certificación.','For any immigration status question, refer the client to an immigration attorney before they sign the certification.']);
   if(s.decline==='y')r.notes.push(['Renuncia a la parte reembolsada: no tiene que contestar el estatus en la declaración (Schedule 3-A, línea 7).','Waives the refunded portion: no status answer is needed on the return (Schedule 3-A, line 7).']);
   if(k==='r')r.review.push(['Revisar documentos. En casos de maltrato se exige además una "conexión sustancial" con la necesidad del beneficio, que evalúa la agencia.','Review documents. Battered alien cases also require a "substantial connection" to the need for the benefit, judged by the agency.']);
   if(k==='m')r.missing.push(['Completa el estatus'+(s.fs==='mfj'?' de ambos cónyuges':''),'Complete the status'+(s.fs==='mfj'?' of both spouses':'')]);
-  r.notes.push(['El estatus se mide el día en que se presenta la declaración que reclama el crédito por primera vez. La regla es final (publicación programada para el 23 dic 2026) y aplica a 2026. Los documentos sugeridos son una recomendación de trabajo, no un requisito publicado.','Status is tested on the day the return first claiming the credit is filed. The rule is final (publication scheduled for Dec 23, 2026) and applies to 2026. Suggested documents are a working recommendation, not a published requirement.']);
+  r.notes.push(['El estatus se mide el día en que se presenta la declaración que reclama el crédito por primera vez. La regla final se publicó el 23 dic 2026 (T.D. 10064, 91 FR 85190), entra en vigor el 22 feb 2027 y aplica a años que terminen el 23 dic 2026 o después, así que incluye 2026. Los documentos sugeridos son una recomendación de trabajo, no un requisito publicado.','Status is tested on the day the return first claiming the credit is filed. The final rule was published on Dec 23, 2026 (T.D. 10064, 91 FR 85190), takes effect Feb 22, 2027 and applies to tax years ending on or after Dec 23, 2026, so it covers 2026. Suggested documents are a working recommendation, not a published requirement.']);
+  r.notes.push(['El estatus se declara bajo pena de perjurio (declaración, enmienda o anexo requerido) solo si hay parte reembolsada y se quiere cobrar. Sin esa declaración no se paga.','Status is declared under penalty of perjury (return, amended return or required schedule) only if there is a refunded portion and it will be claimed. Without it, it is not paid.']);
+  r.notes.push(['Declarar un estatus falso puede ser un delito grave, con multas y prisión.','Declaring a false status can be a felony, with fines and prison.']);
+  r.notes.push(['Si el IRS tiene dudas sobre la declaración, habrá oportunidad de presentar documentos que demuestren el estatus.','If the IRS questions the declaration, there will be an opportunity to provide documents showing the status.']);
+  r.notes.push(['El preparador pagado no está obligado por esta regla a autenticar documentos migratorios ni a decidir la clasificación. Puede confiar de buena fe en lo informado, sin ignorar lo que sabe, y debe hacer preguntas razonables si algo parece incorrecto, inconsistente o incompleto (preámbulo, §§1.6694-1(e) y 1.6695-2).','This rule does not require a paid preparer to authenticate immigration documents or determine the classification. The preparer may rely in good faith on the information given, may not ignore what they know, and must make reasonable inquiries if something appears incorrect, inconsistent or incomplete (preamble, §§1.6694-1(e) and 1.6695-2).']);
+  r.tips.push(['Si no hay estatus calificado, revisa el Form W-4 para no contar con estos reembolsos en la retención. El IRS indicó que actualizará las instrucciones del W-4 y la Pub. 505.','Without qualified status, review Form W-4 so withholding does not count on these refunds. The IRS said it will update the W-4 instructions and Pub. 505.']);
+  r.notes.push(['Sin estatus calificado, la parte reembolsada tampoco se puede acreditar contra impuestos sin pagar ni usar para compensar deudas no tributarias (§1.32-4(d)).','Without qualified status, the refunded portion also cannot be credited against unpaid tax or offset against non-tax debts (§1.32-4(d)).']);
+  r.notes.push(['La elección de §6013(g) o (h) no cambia el estatus migratorio para esta regla.','A §6013(g) or (h) election does not change immigration status for this rule.']);
   return done(r);}
 function fpb(r,s){
-  r.notes.push(['El estatus se mide el día en que se presenta la primera declaración que reclama el crédito.','Status is tested on the day the return first claiming the credit is filed.']);
+  r.notes.push(['El estatus se mide el día en que se presenta la primera declaración que reclama el crédito. Si se reclama por primera vez en una enmienda, cuenta la fecha de esa enmienda.','Status is tested on the day the return first claiming the credit is filed. If it is first claimed on an amended return, the filing date of that amendment counts.']);
   if(s.decline==='y'){r.review.push(['Renuncia a la parte reembolsada (Schedule 3-A, línea 7): no se cobra y no contesta el estatus.','Waives the refunded portion (Schedule 3-A, line 7): it is not paid and no status answer is needed.']);r.docs.push(['Schedule 3-A','Schedule 3-A']);return;}
   const k=s3a(s).k;
   if(k==='n')r.review.push(['Estatus no calificado (T.D. 10064): la parte reembolsada no se paga. Si lo reclama así en la original, una enmienda posterior no la recupera. Si espera un cambio de estatus, evalúalo ANTES de presentar.','Status not qualified (T.D. 10064): the refunded portion is not paid. If claimed this way on the original return, a later amendment does not recover it. If a status change is expected, evaluate it BEFORE filing.']);
   if(k==='r')r.review.push(['Estatus por revisar (Schedule 3-A).','Status needs review (Schedule 3-A).']);
-  if(k==='m')r.missing.push(['Completa el estatus migratorio (Schedule 3-A)','Complete the immigration status (Schedule 3-A)']);
+  if(k==='m')r.review.push(['Estatus pendiente (Schedule 3-A): completa las preguntas de estatus. El estimado supone que califica; sin estatus calificado no se paga la parte reembolsada.','Status pending (Schedule 3-A): answer the status questions. The estimate assumes the status qualifies; without qualified status the refunded portion is not paid.']);
   r.docs.push(['Schedule 3-A si hay parte reembolsable','Schedule 3-A if there is a refundable portion']);}
 /* Si no hay derecho al reembolso (estatus o renuncia), no se muestra como cobro sino como lo que se deja de recibir. */
 const noRefund=s=>s.decline==='y'||((s.st||s.spSt)&&s3a(s).k==='n');
@@ -262,7 +276,7 @@ function lossInfo(list,s){
 function addVerify(r,s){
   const v=(es,en)=>r.verify.push([es,en]);
   if(r.id==='s3a'){
-    v('Schedule 3-A y sus instrucciones siguen en borrador; la tabla de estatus dice "Reserved".','Schedule 3-A and its instructions are still drafts; the status table reads "Reserved".');
+    v('Al 23 dic 2026 no se encontró versión final de Schedule 3-A ni de sus instrucciones; en el borrador la tabla de estatus dice "Reserved".','As of Dec 23, 2026 no final Schedule 3-A or instructions were found; in the draft the status table reads "Reserved".');
     const has=k=>s3a(s).p.some(y=>y.c&&y.c[0]===k);
     if(has('cuhait'))v('Entrante cubano o haitiano sin la categoría marcada directamente o sin parole vigente: el criterio viene de USCIS, no del IRS.','Cuban or Haitian entrant status, especially without current parole: the test comes from USCIS, not the IRS.');
     if(has('parole1'))v("Si el parole ya venció a la fecha de presentación, por sí solo no cuenta: se exige estar con parole de 1 año o más (8 U.S.C. 1641(b)(4)) y el parole termina al vencer (8 CFR 212.5(e)(1)). Es lectura de las normas; el IRS no lo dice expresamente.","If parole has expired by the filing date, it does not count on its own: the person must be paroled for at least 1 year (8 U.S.C. 1641(b)(4)) and parole ends at expiration (8 CFR 212.5(e)(1)). This is a reading of the rules; the IRS does not say it expressly.");
@@ -459,16 +473,19 @@ function saver(s,x){
     r.amounts=[[['Tasa','Rate'],rate+'%'],[['Crédito estimado (no reembolsable)','Estimated credit (nonrefundable)'],usd((own+sp)*rate/100)]];
     r.tips.push(['Una IRA tradicional deducible hecha antes del 15 de abril de 2027 puede bajar el AGI y subir de tramo.','A deductible traditional IRA contribution made by April 15, 2027 can lower AGI and move up a tier.']);}
   r.tips.push(['Desde 2027 el Saver\'s Match reemplaza este crédito para cuentas de retiro (ABLE puede seguir con el crédito).','Starting 2027 the Saver\'s Match replaces this credit for retirement accounts (ABLE may keep the credit).']);
+  r.tips.push(['El preámbulo de T.D. 10064 indica que el Saver\'s Match también es un beneficio público federal. Sus reglas de estatus se publicarán aparte.','The T.D. 10064 preamble states that the Saver\'s Match is also a Federal public benefit. Its status rules will be issued separately.']);
   return done(r);
 }
 
 function ptc(s,x){
   const r=Res('ptc');common(r,s);
-  r.law=[['IRC §36B','https://www.irs.gov/credits-deductions/premium-tax-credit-ptc-overview'],['Instr. Form 8962 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8962--dft.pdf'],['Sin tope de devolución / No repayment cap','https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit']];
+  r.law=[['IRC §36B','https://www.irs.gov/credits-deductions/premium-tax-credit-ptc-overview'],['Instr. Form 8962 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8962--dft.pdf'],['Sin tope de devolución / No repayment cap','https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit'],['P.L. 119-21 §§71301-71302','https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf'],['Federal Register: Premium Tax Credit (§71301)','https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit']];
   r.docs=[['Form 1095-A','Form 1095-A'],['Oferta de seguro del empleador y costo','Employer coverage offer and cost'],['Ingresos de todos en el hogar tributario','Income of everyone in the tax family'],['Form 8962','Form 8962']];
   ask(r,s.mkt,'n','Sin póliza del Marketplace.','No Marketplace policy.','¿Tuvo seguro del Marketplace?','Had Marketplace coverage?');
   if(s.mkt==='n')return done(r);
   ask(r,s.otherCov,'y','Elegible para otra cobertura esencial (Medicare, Medicaid o plan del empleador asequible: hasta 9.96% del ingreso). Se evalúa mes por mes.','Eligible for other essential coverage (Medicare, Medicaid or affordable employer plan: up to 9.96% of income). Tested month by month.','¿Elegible para otra cobertura?','Eligible for other coverage?');
+  ask(r,s.premPaid,'n','Las primas de al menos un mes deben estar pagadas antes de la fecha límite original de la declaración.','Premiums for at least one month must be paid by the original due date of the return.','¿Primas de al menos un mes pagadas a tiempo?','At least one month of premiums paid on time?');
+  if(need(r,s.sepInc,'¿Inscripción especial basada solo en el ingreso?','Special enrollment based only on income?')&&s.sepInc==='y')r.review.push(['Inscripción especial basada solo en el ingreso, sin un cambio de vida: desde 2026 esa póliza puede no calificar para el PTC (borrador de instrucciones del Form 8962). Revisa mes por mes.','Special enrollment based only on income, with no life change: from 2026 that policy may not qualify for the PTC (draft Form 8962 instructions). Check month by month.']);
   ask(r,s.lawful,'n','La persona cubierta no está legalmente presente.','Covered person not lawfully present.','¿Legalmente presente en EE. UU.?','Lawfully present in the US?');
   ask(r,s.isDep,'y','Reclamado como dependiente por otro.','Claimed as a dependent by another.','¿Puede otro reclamarlo?','Can someone else claim them?');
   if(s.fs==='mfs'){if(need(r,s.abuse,'¿Víctima de abuso o abandono conyugal?','Domestic abuse or abandonment exception?')&&s.abuse!=='y')r.fail.push(['MFS no califica salvo excepción.','MFS does not qualify without an exception.']);}
@@ -484,6 +501,8 @@ function ptc(s,x){
   }
   r.notes.push(['El PTC depende de la prima del plan de referencia (SLCSP) del 1095-A. Si hubo APTC, hay que presentar Form 8962 aunque no califique.','PTC depends on the benchmark (SLCSP) premium on Form 1095-A. If APTC was paid, Form 8962 must be filed even if ineligible.']);
   r.tips.push(['No hay tope de devolución desde 2026: reporta cambios de ingreso al Marketplace durante el año.','No repayment cap from 2026: report income changes to the Marketplace during the year.']);
+  r.notes.push(['La regla de T.D. 10064 (Schedule 3-A) no cubre el PTC, que tiene sus propias reglas. Desde 2026 ya no existe la excepción para personas legalmente presentes con ingreso bajo 100% que no pueden recibir Medicaid por su estatus (P.L. 119-21 §71302).','The T.D. 10064 rule (Schedule 3-A) does not cover the PTC, which has its own rules. From 2026 the exception for lawfully present people under 100% of poverty who are barred from Medicaid by status no longer exists (P.L. 119-21 §71302).']);
+  r.tips.push(['Planificación 2027: desde los años que empiezan después del 31 dic 2026, entre los no ciudadanos solo califican residentes permanentes, ciertos entrantes cubanos y haitianos y residentes del Compact (P.L. 119-21 §71301). Avisa antes de renovar la póliza y remite a un abogado de inmigración.','2027 planning: for tax years beginning after Dec 31, 2026, among noncitizens only lawful permanent residents, certain Cuban and Haitian entrants and Compact residents qualify (P.L. 119-21 §71301). Warn clients before renewal and refer them to an immigration attorney.']);
   return done(r);
 }
 function evaluate(s){const x=derive(s);return[s.st||s.spSt?status3a(s):null,dependents(s),hohActive(s)?hohAnalyze(s).result:null,eitc(s,x),ctc(s,x),care(s,x),edu(s,x),adopt(s,x),saver(s,x),ptc(s,x)].filter(Boolean).map(r=>addVerify(markLost(r,s),s));}
@@ -497,7 +516,7 @@ const TIN=[['ssn',['SSN válido para trabajar','Work-valid SSN']],['itin',['ITIN
 const SECTIONS=[
 ['Contribuyente','Taxpayer',[
  ['fs',['Estado civil tributario','Filing status'],[['single',['Soltero','Single']],['mfj',['Casado en conjunto (MFJ)','Married filing jointly']],['mfs',['Casado por separado (MFS)','Married filing separately']],['hoh',['Cabeza de familia (HOH)','Head of household']],['qss',['Viudo calificado (QSS)','Qualifying surviving spouse']]]],
- ['separated',['¿Cumple la regla de cónyuges separados?','Meets the separated spouse rule?'],YN,s=>s.fs==='mfs'],
+ ['separated',['¿Cumple la regla de cónyuges separados?','Meets the separated spouse rule?'],YN,s=>s.fs==='mfs',['Permite el EITC con MFS (§32(d)(2)): vivió con un hijo calificado más de medio año y además no vivió con su cónyuge los últimos 6 meses de 2026, o está separado legalmente (acuerdo escrito o decreto de manutención separada) y no vivían juntos al 31/12.','Allows the EITC on MFS (§32(d)(2)): lived with a qualifying child over half the year and either did not live with the spouse during the last 6 months of 2026, or is legally separated (written agreement or decree of separate maintenance) and was not living with the spouse on 12/31.']],
  ['age',['Edad al 31/12/2026','Age on 12/31/2026'],'n'],
  ['spAge',['Edad del cónyuge','Spouse age'],'n',s=>s.fs==='mfj'],
  ['tin',['Identificación del contribuyente','Taxpayer ID'],TIN],
@@ -506,7 +525,7 @@ const SECTIONS=[
  ['usHome',['¿Vivió en EE. UU. más de medio año?','Lived in the US more than half the year?'],YN],
  ['isDep',['¿Otra persona puede reclamarlo?','Can someone else claim the taxpayer?'],YN],
  ['denied',['¿Algún crédito denegado o reducido antes?','Any credit previously disallowed or reduced?'],YN],
- ['f2555',['¿Presenta Form 2555?','Filing Form 2555?'],YN]]],
+ ['f2555',['¿Presenta Form 2555?','Filing Form 2555?'],YN,null,['Exclusión de ingreso ganado en el extranjero: para quien vive y trabaja fuera de EE. UU. (centro de trabajo en otro país, residencia de buena fe o 330 días de presencia física en 12 meses). Si la presenta, no hay EITC ni ACTC. Quien vive en EE. UU. y solo tiene familia afuera responde No.','Foreign earned income exclusion: for those living and working outside the US (tax home abroad, bona fide residence or 330 days of physical presence in 12 months). If filed, no EITC or ACTC. Someone living in the US with family abroad answers No.']]]],
 ['Estatus para Schedule 3-A (8 U.S.C. §1641)','Schedule 3-A status (8 U.S.C. §1641)',[
  ['st',['Estatus del contribuyente','Taxpayer status'],ST.map(x=>[x[0],x[1]])],
  ['stPet',['¿Petición aprobada o pendiente con caso prima facie?','Petition approved or pending with prima facie case?'],YN,s=>isBat(s.st)],
@@ -524,11 +543,11 @@ const SECTIONS=[
  ['spCuOrd',['Cónyuge: ¿tiene orden de remoción final?','Spouse: has a final removal order?'],YN,s=>s.fs==='mfj'&&CUASK.includes(s.spSt)&&s.spCuNat==='y'&&(s.spCuPar==='y'||s.spCuProc==='y')],
  ['decline',['¿Renuncia a cobrar la parte reembolsada? (Schedule 3-A, línea 7)','Waive the refunded portion? (Schedule 3-A, line 7)'],YN]]],
 ['Ingresos 2026','2026 income',[
- ['agi',['AGI (ingreso bruto ajustado)','AGI (adjusted gross income)'],'n'],
- ['earned',['Ingreso del trabajo (salarios + neto de negocio)','Earned income (wages + net self-employment)'],'n'],
+ ['agi',['AGI (ingreso bruto ajustado)','AGI (adjusted gross income)'],'n',null,['Ingreso total (línea 9) menos ajustes (Schedule 1, parte II, línea 26 → línea 10). Es la línea 11a del Form 1040 de 2026 (se repite en la 11b, página 2). Basta una estimación.','Total income (line 9) minus adjustments (Schedule 1, Part II, line 26 → line 10). It is line 11a on the 2026 Form 1040 (repeated on line 11b, page 2). An estimate is fine.']],
+ ['earned',['Ingreso del trabajo (salarios + neto de negocio)','Earned income (wages + net self-employment)'],'n',null,['Salarios y propinas (W-2, casilla 1) más la ganancia neta del negocio propio (Schedule C) menos la mitad deducible del impuesto de autoempleo. Si el negocio tuvo pérdida, réstala. No incluye pensiones, desempleo, Seguro Social ni manutención. Basta una estimación.','Wages and tips (W-2, box 1) plus net self-employment profit (Schedule C) minus the deductible half of SE tax. Subtract a business loss. Excludes pensions, unemployment, Social Security and child support. An estimate is fine.']],
  ['earnLow',['Ingreso del trabajo del cónyuge que gana menos','Earned income of the lower-earning spouse'],'n',s=>s.fs==='mfj'&&s.careAny==='y'],
  ['invest',['Ingreso de inversión (0 si no hay)','Investment income (0 if none)'],'n'],
- ['taxLeft',['Impuesto después de créditos no reembolsables, incluido SE tax (opcional)','Tax after nonrefundable credits, incl. SE tax (optional)'],'n']]],
+ ['taxLeft',['Impuesto después de créditos no reembolsables, incluido SE tax (opcional)','Tax after nonrefundable credits, incl. SE tax (optional)'],'n',null,['Incluye también otros impuestos de la declaración que cuentan para este cálculo, como la devolución de adelantos del PTC en exceso. No restes las retenciones ni los pagos estimados.','Also include other taxes on the return that count for this computation, such as repayment of excess advance PTC. Do not subtract withholding or estimated payments.']]]],
 ['deps'],
 ['Cuidado de dependientes','Dependent care',[
  ['careAny',['¿Pagó cuidado para trabajar o buscar trabajo?','Paid care to work or look for work?'],YN],
@@ -568,6 +587,8 @@ const SECTIONS=[
  ['state',['¿Dónde vive?','Where do they live?'],[['c',['48 estados y DC (incl. TN)','48 states and DC (incl. TN)']],['ak',['Alaska','Alaska']],['hi',['Hawái','Hawaii']]],s=>s.mkt==='y'],
  ['magi',['Ingreso del hogar para PTC (vacío = AGI)','Household income for PTC (blank = AGI)'],'n',s=>s.mkt==='y'],
  ['otherCov',['¿Elegible para Medicare, Medicaid o plan asequible del empleador?','Eligible for Medicare, Medicaid or affordable employer plan?'],YN,s=>s.mkt==='y'],
+ ['premPaid',['¿Las primas de al menos un mes están pagadas (o lo estarán antes de la fecha límite original)?','Premiums for at least one month paid (or will be by the original due date)?'],YN,s=>s.mkt==='y'],
+ ['sepInc',['¿Se inscribió en un periodo especial solo por su nivel de ingreso, sin un cambio de vida?','Enrolled in a special period only because of income level, with no life change?'],YN,s=>s.mkt==='y'],
  ['lawful',['¿La persona cubierta está legalmente presente?','Is the covered person lawfully present?'],YN,s=>s.mkt==='y'],
  ['abuse',['¿Aplica la excepción por abuso o abandono conyugal?','Domestic abuse or abandonment exception?'],YN,s=>s.mkt==='y'&&s.fs==='mfs']]]];
 const DEP=[
@@ -597,6 +618,9 @@ const HOH=[
  ['cost',['¿Pagó más de la mitad del costo de mantener su hogar?','Paid over half the cost of keeping up the home?'],YN]];
 const NAMES={s3a:['Estatus Schedule 3-A (parte reembolsable)','Schedule 3-A status (refundable portion)'],dep:['¿Quién califica como dependiente?','Who qualifies as a dependent?'],hoh:['Cabeza de familia (HOH)','Head of household (HOH)'],eitc:['Earned Income Tax Credit (EITC)','Earned Income Tax Credit (EITC)'],ctc:['Child Tax Credit / ACTC / Otros dependientes','Child Tax Credit / ACTC / Other dependents'],care:['Cuidado de hijos y dependientes','Child and Dependent Care'],edu:['Educación: AOTC y Lifetime Learning','Education: AOTC and Lifetime Learning'],adopt:['Crédito de adopción','Adoption credit'],saver:["Saver's Credit","Saver's Credit"],ptc:['Premium Tax Credit','Premium Tax Credit']};
 const STATUS={yes:['Elegible (preliminar)','Eligible (preliminary)'],review:['Revisar','Review'],no:['No elegible','Not eligible'],missing:['Faltan datos','Missing data']};
+const GROUPS=[[['Situación del cliente','Client situation'],['s3a','dep','hoh']],
+[['Créditos afectados por la nueva regla','Credits affected by the new rule'],['eitc','ctc','edu','adopt'],['T.D. 10064 limita la parte reembolsada de estos créditos. No afecta al crédito por otros dependientes ni al Lifetime Learning, que aparecen en las mismas tarjetas.','T.D. 10064 limits the refunded portion of these credits. It does not affect the credit for other dependents or Lifetime Learning, shown on the same cards.']],
+[['Otros créditos, con cambios este año','Other credits, with changes this year'],['care','saver','ptc'],['No les aplica esa regla. El PTC tiene sus propias reglas de estatus.','That rule does not apply to them. The PTC has its own status rules.']]];
 const $=id=>document.getElementById(id);
 function el(t,a={},...kids){const e=document.createElement(t);for(const k in a){if(k==='text')e.textContent=a[k];else if(k.startsWith('on'))e[k]=a[k];else e.setAttribute(k,a[k]);}e.append(...kids.filter(Boolean));return e;}
 let vis=[],dyn=[];
@@ -607,7 +631,7 @@ function field(obj,def,id,test){
   if(type==='n'){c=el('input',{id,type:'number',min:'0',step:'any',inputmode:'decimal'});c.value=obj[key]??'';c.oninput=()=>{obj[key]=c.value;update();};}
   else{c=el('select',{id},el('option',{value:'',text:'—'}),...type.map(([v,t])=>el('option',{value:v,text:L(t)})));c.value=obj[key]||'';c.onchange=()=>{obj[key]=c.value;update();};}
   const fn=typeof label==='function',span=el('span',{text:L(fn?label(S):label)});if(fn)dyn.push({span,f:label});
-  const node=el('label',{for:id},span,c);
+  const node=el('label',{for:id},span,def[4]&&el('small',{class:'hint',text:L(def[4])}),c);
   if(test)vis.push({node,test});
   return node;
 }
@@ -639,7 +663,9 @@ function results(){
   const list=evaluate(S),li=lossInfo(list,S);
   if(li)box.append(el('details',{class:'card no',open:''},el('summary',{},el('span',{class:'name',text:L(['Lo que no se cobra','What is not paid'])}),el('span',{class:'sum',text:L(li.label)+': '+li.value})),
     el('div',{class:'body'},el('table',{},...li.rows.map(a=>el('tr',{},el('td',{text:L(a[0])}),el('td',{class:'v',text:a[1]})))),el('p',{class:'why',text:L(li.note)}))));
-  list.forEach(r=>{
+  GROUPS.forEach(([title,ids,intro])=>{const group=list.filter(r=>ids.includes(r.id));if(!group.length)return;
+  box.append(el('h2',{class:'grp',text:L(title)}));if(intro)box.append(el('p',{class:'why',text:L(intro)}));
+  group.forEach(r=>{
     const d=el('details',{class:'card '+r.status});d.open=openCards.has(r.id);
     d.ontoggle=()=>d.open?openCards.add(r.id):openCards.delete(r.id);
     const main=r.status==='yes'||r.status==='review'?r.amounts[r.lost?r.ri:r.id==='ctc'||r.id==='edu'||r.id==='hoh'||r.id==='adopt'?0:r.amounts.length-1]:null;
@@ -651,6 +677,7 @@ function results(){
       r.status!=='no'?block(['Documentos a pedir','Documents to request'],r.docs):null,
       el('div',{},el('h4',{text:L(['Base legal','Legal authority'])}),el('ul',{},...r.law.map(([t,u])=>el('li',{},el('a',{href:u,target:'_blank',rel:'noopener',text:t})))))));
     box.append(d);
+  });
   });
 }
 function summaryText(){const list=evaluate(S),li=lossInfo(list,S);return (li?L(li.label)+': '+li.value+'\n\n':'')+list.map(r=>L(NAMES[r.id])+': '+L(STATUS[r.status])+'\n'+[...r.fail,...r.review,...r.missing].map(x=>'  - '+L(x)).concat(r.verify.map(x=>'  - '+L(['Por verificar: ','To be verified: '])+L(x))).join('\n')+(r.amounts.length?'\n'+r.amounts.map(a=>'  '+L(a[0])+': '+a[1]).join('\n'):'')).join('\n\n')+'\n\n'+document.querySelector('.disc').textContent;}
