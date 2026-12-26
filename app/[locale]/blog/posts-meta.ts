@@ -7,6 +7,8 @@ export type PostMeta = {
   descEn: string;
   descEs: string;
   date: string;
+  // Día exacto (AAAA-MM-DD) para el sitemap. Si falta, el sitemap usa el día 1 del mes de `date`.
+  isoDate?: string;
   readTime: string;
   tag: string;
   tagColor: string;
@@ -22,6 +24,7 @@ export const blogPosts: PostMeta[] = [
     descEn: "What changed in 2026 for the EITC, ACTC, AOTC and adoption credits, who may receive the refundable part, and how to review your case before you file.",
     descEs: "Qué cambió en 2026 para los créditos EITC, ACTC, AOTC y de adopción, quién podría recibir la parte reembolsable y cómo revisar tu caso antes de declarar.",
     date: "December 2026",
+    isoDate: "2026-12-25",
     readTime: "8 min",
     tag: "Taxes",
     tagColor: "rgba(245,158,11,0.1)",
