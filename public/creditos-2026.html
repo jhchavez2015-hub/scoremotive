@@ -52,11 +52,11 @@ table{width:100%;border-collapse:collapse;margin-top:8px}td{border-bottom:1px so
 </style></head><body>
 <header><div><h1 data-es="¿Tu reembolso cambia en 2026?" data-en="Is your refund changing for 2026?"></h1><p data-es="Año fiscal 2026 (se declara en 2027)" data-en="Tax year 2026 (filed in 2027)"></p></div>
 <div class="bar"><a class="btn" href="/" data-es="Ir a scoremotive" data-en="Go to scoremotive"></a><button id="lang" type="button"></button><button id="copy" type="button" data-es="Copiar resumen" data-en="Copy summary"></button><button id="clear" type="button" data-es="Borrar respuestas" data-en="Clear answers"></button></div></header>
-<p class="disc" data-es="Importante: esta guía es solo orientación general. No es asesoría fiscal, legal ni migratoria, no decide si calificas y no promete un reembolso. No calcula cuánto recibirías. Las reglas pueden cambiar y algunos formularios e instrucciones de 2026 siguen en borrador. No te pide nombre ni número de Seguro Social y no guarda lo que escribes. Revisa tu caso antes de presentar la declaración. Este sitio no está afiliado al IRS ni cuenta con su aprobación." data-en="Important: this guide is general information only. It is not tax, legal or immigration advice, does not decide whether you qualify and does not promise a refund. It does not calculate how much you would get. Rules can change and some 2026 forms and instructions are still drafts. It does not ask for your name or Social Security number and does not save what you type. Review your case before filing. This site is not affiliated with or endorsed by the IRS."></p>
+<p class="disc" data-es="Importante: esta guía es solo orientación general. No es asesoría fiscal, legal ni migratoria, no decide si calificas y no promete un reembolso. No calcula cuánto recibirías. Las reglas pueden cambiar. El formulario Schedule 3-A sigue en borrador. Los formularios 8812, 8863 y 8962 de 2026 ya están publicados, pero sus instrucciones siguen en borrador. No te pide nombre ni número de Seguro Social y no guarda lo que escribes. Revisa tu caso antes de presentar la declaración. Este sitio no está afiliado al IRS ni cuenta con su aprobación." data-en="Important: this guide is general information only. It is not tax, legal or immigration advice, does not decide whether you qualify and does not promise a refund. It does not calculate how much you would get. Rules can change. The Schedule 3-A form is still a draft. The 2026 Forms 8812, 8863 and 8962 are published, but their instructions are still drafts. It does not ask for your name or Social Security number and does not save what you type. Review your case before filing. This site is not affiliated with or endorsed by the IRS."></p>
 <p class="partial"><strong data-es="Estos no son todos los créditos disponibles." data-en="These are not all the available credits."></strong> <span data-es="Esta herramienta revisa solo algunos. Puede haber otros créditos y deducciones que apliquen, aunque no aparezcan aquí." data-en="This tool reviews only some of them. Other credits and deductions may apply even if they are not shown here."></span> <a href="https://www.irs.gov/credits-and-deductions-for-individuals" target="_blank" rel="noopener" data-es="Ver créditos y deducciones en IRS.gov" data-en="See credits and deductions on IRS.gov"></a></p>
 <main><section><h2 data-es="Entrevista" data-en="Interview"></h2><div id="form"></div></section>
 <section><h2 data-es="Resultados" data-en="Results"></h2><p class="advice" data-es="Antes de presentar tu declaración, revisa tu caso con un preparador de impuestos calificado." data-en="Before filing your return, review your case with a qualified tax preparer."></p><textarea id="out" hidden readonly aria-label="Resumen / Summary"></textarea><div id="results" aria-live="polite"></div><p class="partial"><strong data-es="Estos no son todos los créditos disponibles." data-en="These are not all the available credits."></strong> <span data-es="Esta herramienta revisa solo algunos. Puede haber otros créditos y deducciones que apliquen, aunque no aparezcan aquí." data-en="This tool reviews only some of them. Other credits and deductions may apply even if they are not shown here."></span> <a href="https://www.irs.gov/credits-and-deductions-for-individuals" target="_blank" rel="noopener" data-es="Ver créditos y deducciones en IRS.gov" data-en="See credits and deductions on IRS.gov"></a></p><div class="contact"><strong data-es="¿Dudas sobre tus créditos? Revisemos tu caso." data-en="Questions about your credits? Let us review your case."></strong><a class="cbtn" href="mailto:precisiontaxbookstn@gmail.com?subject=Revisar%20mis%20cr%C3%A9ditos%202026" data-es="Escríbenos por email" data-en="Email us"></a><p>precisiontaxbookstn@gmail.com</p><p data-es="No envíes por email tu número de Seguro Social, ITIN ni documentos." data-en="Do not email your Social Security number, ITIN or documents."></p></div></section></main>
-<footer><p data-es="Antes de presentar, habla con un preparador de impuestos calificado. Para dudas sobre tu estatus migratorio, consulta a un abogado de inmigración. Información revisada el 24 de diciembre de 2026." data-en="Before filing, talk to a qualified tax preparer. For immigration status questions, consult an immigration attorney. Information reviewed on December 24, 2026."></p></footer>
+<footer><p data-es="Antes de presentar, habla con un preparador de impuestos calificado. Para dudas sobre tu estatus migratorio, consulta a un abogado de inmigración. Información revisada el 25 de diciembre de 2026." data-en="Before filing, talk to a qualified tax preparer. For immigration status questions, consult an immigration attorney. Information reviewed on December 25, 2026."></p></footer>
 <script>
 /* Reglas año fiscal 2026. Cada texto es [es, en]. */
 const EITC={0:{eia:8680,max:664,s:[10860,19540],j:[18140,26820]},1:{eia:13020,max:4427,s:[23890,51593],j:[31160,58863]},2:{eia:18290,max:7316,s:[23890,58629],j:[31160,65899]},3:{eia:18290,max:8231,s:[23890,62974],j:[31160,70244]}};
@@ -198,7 +198,7 @@ const incomplete=(r,i,p)=>{if(p&&p.needAge)r.missing.push(['Edad del contribuyen
 function dependents(s){
   if(!s.deps.length)return null;
   const r=Res('dep');
-  r.law=[['IRC §152','https://www.law.cornell.edu/uscode/text/26/152'],['Pub. 501','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32 (§152(d), $5,300)','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
+  r.law=[['IRC §152','https://www.law.cornell.edu/uscode/text/26/152'],['Pub. 501 (2025)','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32 (§152(d), $5,300)','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
   r.docs=[['Prueba de parentesco (actas)','Proof of relationship (certificates)'],['Prueba de residencia','Proof of residency'],['Cálculo de manutención (hoja de la Pub. 501)','Support worksheet (Pub. 501)'],['Form 2120 si hay manutención múltiple; Form 8332 si aplica','Form 2120 for multiple support; Form 8332 if applicable']];
   let any=false;
   s.deps.forEach((d,i)=>{const p=analyze(d,s);
@@ -218,7 +218,7 @@ const hohActive=s=>s.fs==='hoh'||((s.fs==='single'||s.fs==='mfs')&&s.deps.length
 function hohAnalyze(s){
   const ask=new Set(['mar','cost']),r=Res('hoh'),people=s.deps.map(d=>({d,p:analyze(d,s),ask:new Set()}));
   const Q=(k,es,en)=>{ask.add(k);need(r,s[k],es,en);return s[k];};
-  r.law=[['IRC §2(b)','https://www.law.cornell.edu/uscode/text/26/2'],['IRC §7703(b)','https://www.law.cornell.edu/uscode/text/26/7703'],['Pub. 501, Table 4','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
+  r.law=[['IRC §2(b)','https://www.law.cornell.edu/uscode/text/26/2'],['IRC §7703(b)','https://www.law.cornell.edu/uscode/text/26/7703'],['Pub. 501 (2025), Table 4','https://www.irs.gov/publications/p501'],['Rev. Proc. 2025-32','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf']];
   r.docs=[['Recibos de renta o hipoteca, servicios y comida del hogar','Rent or mortgage, utility and food receipts'],['Prueba de residencia de la persona calificada','Proof of residency of the qualifying person'],['Decreto de divorcio o separación','Divorce or separation decree']];
   const mar=Q('mar','Situación marital al 31/12','Marital situation on 12/31');
   need(r,s.nra,...NRA);nraU(r,s);
@@ -316,7 +316,7 @@ function cub(v,base,nat,par,proc,ord){
 }
 function s3a(s){const p=[cub(s.st,one(s.st,s.stPet,s.stHome),s.cuNat,s.cuPar,s.cuProc,s.cuOrd)];if(s.fs==='mfj')p.push(cub(s.spSt,one(s.spSt,s.spPet,s.spHome),s.spCuNat,s.spCuPar,s.spCuProc,s.spCuOrd));const k=['q','m','r','n'].find(x=>p.some(y=>y.k===x));return{k,p};}
 function status3a(s){const r=Res('s3a'),{k,p}=s3a(s);
-  r.law=[['8 U.S.C. §1641(b) y (c)','https://www.law.cornell.edu/uscode/text/8/1641'],['Reglamento final / Final rule T.D. 10064','https://www.federalregister.gov/d/2026-26208'],['USCIS: Cuban-Haitian Entrants','https://www.uscis.gov/save/resources/information-for-save-users-cuban-haitian-entrants'],['Schedule 3-A (borrador / draft)','https://www.irs.gov/pub/irs-dft/f1040s3a--dft.pdf']];
+  r.law=[['8 U.S.C. §1641(b) y (c)','https://www.law.cornell.edu/uscode/text/8/1641'],['Reglamento final / Final rule T.D. 10064','https://www.federalregister.gov/d/2026-26208'],['USCIS: Cuban-Haitian Entrants','https://www.uscis.gov/save/resources/information-for-save-users-cuban-haitian-entrants'],['Schedule 3-A (2026): formulario en borrador / draft form','https://www.irs.gov/pub/irs-dft/f1040s3a--dft.pdf']];
   p.forEach(x=>{if(!x.c)return;r.notes.push(x.c[1]);if(x.c[3])r.docs.push(x.c[3]);});
   r.notes=uniq(r.notes);r.docs=uniq(r.docs);
   if(k==='q')r.notes.push(['Línea 8 del Schedule 3-A: "Sí" (preliminar).'+(s.fs==='mfj'?' En conjunta basta con un cónyuge.':''),'Schedule 3-A line 8: "Yes" (preliminary).'+(s.fs==='mfj'?' On a joint return one spouse is enough.':'')]);
@@ -367,7 +367,7 @@ function lossInfo(list,s){
 function addVerify(r,s){
   const v=(es,en)=>r.verify.push([es,en]);
   if(r.id==='s3a'){
-    v('Al 23 dic 2026 no se encontró versión final de Schedule 3-A ni de sus instrucciones; en el borrador la tabla de estatus dice "Reserved".','As of Dec 23, 2026 no final Schedule 3-A or instructions were found; in the draft the status table reads "Reserved".');
+    v('Al 25 dic 2026, el formulario Schedule 3-A sigue en borrador y no se encontraron sus instrucciones, ni en borrador ni finales. En el formulario, la tabla de estatus dice "Reserved".','As of Dec 25, 2026, the Schedule 3-A form is still a draft and no instructions were found, draft or final. On the form, the status table reads "Reserved".');
     const has=k=>s3a(s).p.some(y=>y.c&&y.c[0]===k);
     if(has('cuhait'))v('Entrante cubano o haitiano sin la categoría marcada directamente o sin parole vigente: el criterio viene de USCIS, no del IRS.','Cuban or Haitian entrant status, especially without current parole: the test comes from USCIS, not the IRS.');
     if(has('parole1'))v("Si el parole ya venció a la fecha de presentación, por sí solo no cuenta: se exige estar con parole de 1 año o más (8 U.S.C. 1641(b)(4)) y el parole termina al vencer (8 CFR 212.5(e)(1)). Es lectura de las normas; el IRS no lo dice expresamente.","If parole has expired by the filing date, it does not count on its own: the person must be paroled for at least 1 year (8 U.S.C. 1641(b)(4)) and parole ends at expiration (8 CFR 212.5(e)(1)). This is a reading of the rules; the IRS does not say it expressly.");
@@ -375,10 +375,10 @@ function addVerify(r,s){
     if(has('trata'))v('Víctima de trata sin visa T: 22 U.S.C. 7105(b)(1) la equipara a refugiado, pero ni el IRS ni el reglamento dicen cómo aplica a estos créditos. HHS emite la certificación (acf.gov).','Trafficking victim without a T visa: 22 U.S.C. 7105(b)(1) treats them like refugees, but neither the IRS nor the rule says how it applies to these credits.');
   }
   if(r.id==='eitc')v('El monto se calcula por tramos de $50, como la tabla EIC de la Pub. 596 (2026). Confirma con la tabla al preparar la declaración.','The amount is computed in $50 bands, like the EIC Table in Pub. 596 (2026). Confirm with the table when preparing the return.');
-  if(r.id==='actc')v('Schedule 8812 en borrador. La app no calcula el método alterno de ACTC para 3 o más hijos.','Schedule 8812 is a draft. The app does not compute the alternative ACTC method for 3+ children.');
-    if(r.id==='aotc'&&r.status!=='no')v('Instrucciones del Form 8863 de 2026 en borrador: confirma las excepciones del 1098-T.','The 2026 Form 8863 instructions are a draft: confirm the 1098-T exceptions.');
+  if(r.id==='actc')v('El formulario Schedule 8812 de 2026 ya está publicado; sus instrucciones siguen en borrador. La app no calcula el método alterno de ACTC para 3 o más hijos.','The 2026 Schedule 8812 form is published; its instructions are still a draft. The app does not compute the alternative ACTC method for 3+ children.');
+    if(r.id==='aotc'&&r.status!=='no')v('El Form 8863 de 2026 ya está publicado; sus instrucciones siguen en borrador: confirma las excepciones del 1098-T.','The 2026 Form 8863 is published; its instructions are still a draft: confirm the 1098-T exceptions.');
   if((r.id==='aotc'||r.id==='llc')&&r.status!=='no'&&s.fs==='mfj'&&[s.tin,s.spTin].includes('itin'))v('Cónyuge estudiante sin SSN: según el borrador de las instrucciones del Form 8863 (2026) basta con que el otro cónyuge tenga SSN válido.','Student spouse without an SSN: under the draft 2026 Form 8863 instructions it is enough that the other spouse has a valid SSN.');
-  if(r.id==='ptc')v('Form 8962 en borrador. La contribución esperada es aproximada (interpolación).','Form 8962 is a draft. The expected contribution is approximate (interpolation).');
+  if(r.id==='ptc')v('El Form 8962 de 2026 ya está publicado; sus instrucciones siguen en borrador. La contribución esperada es aproximada (interpolación).','The 2026 Form 8962 is published; its instructions are still a draft. The expected contribution is approximate (interpolation).');
   if(r.id==='dep'||r.id==='hoh')v('La Pub. 501 de 2026 no está disponible (el borrador revisado es de 2025). El límite de $5,300 sí está confirmado en Rev. Proc. 2025-32.','The 2026 Pub. 501 is not available (the draft reviewed is for 2025). The $5,300 limit is confirmed in Rev. Proc. 2025-32.');
   return r;
 }
@@ -392,7 +392,7 @@ function eicTable(x,t,th,end){
 }
 function eitc(s,x){
   const r=Res('eitc');common(r,s);
-  r.law=[['IRC §32; Rev. Proc. 2025-32 §4.06','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['Pub. 596 (2026)','https://www.irs.gov/publications/p596'],['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
+  r.law=[['IRC §32','https://www.law.cornell.edu/uscode/text/26/32'],['Rev. Proc. 2025-32 §4.06','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['Pub. 596 (2026)','https://www.irs.gov/publications/p596'],['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
   r.docs=[['Tarjetas de Seguro Social de todos','Social Security cards for everyone'],['W-2, 1099 y libros del negocio (ingresos y gastos)','W-2s, 1099s and business books (income and expenses)'],['Prueba de residencia del menor (escuela, médico, arrendamiento)','Proof of child residency (school, medical, lease)'],['Schedule EIC si hay hijos','Schedule EIC if children']];
   need(r,s.earned,'Ingreso del trabajo','Earned income');
   need(r,s.invest,'Ingreso de inversión','Investment income');
@@ -446,7 +446,7 @@ function eitc(s,x){
 
 function ctc(s,x){
   const r=Res('ctc');common(r,s);exclNeed(r,s);
-  r.law=[['IRC §24; Rev. Proc. 2025-32 §4.05','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['IRS: Child Tax Credit','https://www.irs.gov/credits-deductions/individuals/child-tax-credit'],['Instr. Schedule 8812 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i1040s8--dft.pdf']];
+  r.law=[['IRC §24','https://www.law.cornell.edu/uscode/text/26/24'],['Rev. Proc. 2025-32 §4.05','https://www.irs.gov/pub/irs-drop/rp-25-32.pdf'],['IRS: Child Tax Credit','https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents'],['Schedule 8812 (2026)','https://www.irs.gov/pub/irs-pdf/f1040s8.pdf'],['Instr. Schedule 8812 (2026): instrucciones en borrador / draft instructions','https://www.irs.gov/pub/irs-dft/i1040s8--dft.pdf']];
   r.docs=[['SSN de cada hijo; SSN o ITIN de los demás','SSN for each child; SSN or ITIN for others'],['Prueba de parentesco y residencia','Proof of relationship and residency'],['Form 8332 si aplica','Form 8332 if applicable'],['Schedule 8812','Schedule 8812']];
   need(r,s.tin,'Tipo de identificación del contribuyente','Taxpayer ID type');
   if(s.fs==='mfj')need(r,s.spTin,'Tipo de identificación del cónyuge','Spouse ID type');
@@ -465,7 +465,7 @@ function ctc(s,x){
 }
 function ctcSplit(r,s,x,k,o){
   const card=id=>Object.assign(Res(id),{fail:[...r.fail],review:[...r.review],missing:[...r.missing],docs:[...r.docs],notes:[...r.notes],law:r.law});
-  const c=card('ctc'),a=card('actc'),d=card('odc'),open=r.missing.length;
+  const c=card('ctc'),a=card('actc'),d=card('odc'),open=r.missing.length;a.law=[...r.law,['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
   if(!open){
     if(!k){c.fail.push(['Ningún hijo cumple para el CTC (menor de 17 con SSN válido, y SSN del contribuyente o del cónyuge).','No child qualifies for the CTC (under 17 with a valid SSN, and an SSN for the taxpayer or spouse).']);
       a.fail.push(['Sin un hijo que cumpla para el CTC no hay ACTC.','Without a CTC qualifying child there is no ACTC.']);}
@@ -488,7 +488,7 @@ function ctcSplit(r,s,x,k,o){
 
 function care(s,x){
   const r=Res('care');common(r,s);
-  r.law=[['IRC §21 (P.L. 119-21 §70405)','https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions'],['Instr. Form 2441 (2026)','https://www.irs.gov/instructions/i2441']];
+  r.law=[['IRC §21','https://www.law.cornell.edu/uscode/text/26/21'],['IRS: cambios de ley / law changes (P.L. 119-21 §70405)','https://www.irs.gov/newsroom/working-families-tax-cuts'],['Instr. Form 2441 (2026)','https://www.irs.gov/instructions/i2441']];
   r.docs=[['Nombre, dirección y TIN del proveedor (Form W-10)','Provider name, address and TIN (Form W-10)'],['Recibos de pago','Payment receipts'],['W-2 casilla 10 (beneficios de cuidado)','W-2 box 10 (care benefits)'],['Form 2441','Form 2441']];
   ask(r,s.careAny,'n','No pagó cuidado para poder trabajar o buscar trabajo.','No care paid in order to work or look for work.','¿Pagó cuidado para trabajar o buscar trabajo?','Paid care to work or look for work?');
   if(s.careAny==='n')return done(r);
@@ -557,7 +557,7 @@ function stuSsnOf(s){
 function claimed(r,s,es,en){if(need(r,s.isDep,'¿Puede otro reclamarlo?','Can someone else claim them?')&&s.isDep==='y')ask(r,s.depTaken,'y',es,en,'¿Esa persona lo reclama?','Does that person claim them?');}
 function edu(s,x){
   const r=Res('edu');common(r,s);if(s.eduAny==='y')exclNeed(r,s);
-  r.law=[['IRC §25A','https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc'],['IRC §1(g)','https://www.law.cornell.edu/uscode/text/26/1'],['Form 8863 (2026)','https://www.irs.gov/pub/irs-pdf/f8863.pdf'],['Instr. Form 8863 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8863--dft.pdf']];
+  r.law=[['IRC §25A','https://www.law.cornell.edu/uscode/text/26/25A'],['IRS: créditos de educación / education credits','https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-and-llc'],['IRC §1(g)','https://www.law.cornell.edu/uscode/text/26/1'],['Form 8863 (2026)','https://www.irs.gov/pub/irs-pdf/f8863.pdf'],['Instr. Form 8863 (2026): instrucciones en borrador / draft instructions','https://www.irs.gov/pub/irs-dft/i8863--dft.pdf']];
   r.docs=[['Form 1098-T','Form 1098-T'],['EIN de la institución (AOTC)','School EIN (AOTC)'],['Recibos de matrícula y materiales; becas','Tuition and materials receipts; scholarships'],['Form 8863','Form 8863']];
   ask(r,s.eduAny,'n','No hay gastos de educación superior.','No higher education expenses.','¿Hubo gastos de educación superior?','Any higher education expenses?');
   if(s.eduAny==='n')return eduSplit(r,s,x,undefined);
@@ -585,7 +585,7 @@ function edu(s,x){
 }
 function eduSplit(r,s,x,aotc){
   const card=id=>Object.assign(Res(id),{fail:[...r.fail],review:[...r.review],missing:[...r.missing],docs:[...r.docs],law:r.law});
-  const a=card('aotc'),l=card('llc');
+  const a=card('aotc'),l=card('llc');a.law=[...r.law,['T.D. 10064 (final)','https://www.federalregister.gov/d/2026-26208']];
   if(aotc===null)a.missing.push(['Responde las 5 preguntas del AOTC','Answer the 5 AOTC questions']);
   if(aotc===false){const w=[[s.eduDone4==='y','ya había completado 4 años de universidad','already completed 4 years of college'],[s.eduPrior==='4','el AOTC ya se reclamó 4 años o más por este estudiante','AOTC already claimed for 4 or more years for this student'],[s.eduProg==='n','no estudiaba para un título, certificado u otra credencial','not in a program leading to a degree, certificate or credential'],[s.eduHalf==='n','no llevó al menos medio tiempo en ningún periodo que empezó en 2026','not at least half-time in any period starting in 2026'],[s.eduDrug==='y','tiene una condena por delito grave de drogas','has a felony drug conviction']].filter(z=>z[0]);
     a.fail.push(['No cumple las condiciones del AOTC: '+w.map(z=>z[1]).join('; ')+'. Revisa Lifetime Learning.','Does not meet the AOTC conditions: '+w.map(z=>z[2]).join('; ')+'. Check Lifetime Learning.']);}
@@ -598,7 +598,7 @@ function eduSplit(r,s,x,aotc){
   const tip=['Los gastos pagados en 2026 para un periodo que empieza en enero a marzo de 2027 cuentan en 2026. Elegir cuándo pagar permite planificar.','Amounts paid in 2026 for a term starting January to March 2027 count in 2026, so payment timing can be planned.'];
   a.tips.push(tip);l.tips.push(tip);
   if(aotc&&!a.fail.length){
-    const u=u24(s),cite=['Regla de la ley (IRC §§25A(i) y 1(g)) y del Form 8863 de 2026, línea 7. Las instrucciones de 2026 siguen en borrador: confirma con la versión final.','Rule under the law (IRC §§25A(i) and 1(g)) and the 2026 Form 8863, line 7. The 2026 instructions are still a draft: confirm with the final version.'];
+    const u=u24(s),cite=['Regla de la ley (IRC §§25A(i) y 1(g)) y del Form 8863 de 2026, línea 7. El formulario ya está publicado; sus instrucciones de 2026 siguen en borrador: confirma con la versión final.','Rule under the law (IRC §§25A(i) and 1(g)) and the 2026 Form 8863, line 7. The form is published; its 2026 instructions are still a draft: confirm with the final version.'];
     const say=n=>{a.notes.push(n);a.sumNotes.push(n);};
     if(u.dep&&!u.blocked){say(['El estudiante es un dependiente: el crédito lo toma quien lo reclama y el estudiante no puede reclamar su propio AOTC. La parte reembolsable depende del AGI de quien reclama y de la regla de estatus (Schedule 3-A).','The student is a dependent: whoever claims them takes the credit and the student cannot claim their own AOTC. The refundable part depends on the claimant\'s AGI and the status rule (Schedule 3-A).']);}
     if(u.blocked){
@@ -654,7 +654,7 @@ function adopt(s,x){
 
 function saver(s,x){
   const r=Res('saver');common(r,s);exclNeed(r,s);
-  r.law=[['IRC §25B; Notice 2025-67','https://www.irs.gov/pub/irs-drop/n-25-67.pdf'],['IRS: Saver\'s Credit','https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-credit-savers-credit']];
+  r.law=[['IRC §25B','https://www.law.cornell.edu/uscode/text/26/25B'],['Notice 2025-67','https://www.irs.gov/pub/irs-drop/n-25-67.pdf'],['IRS: Saver\'s Credit','https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-credit-savers-credit']];
   r.docs=[['W-2 casilla 12, estados de IRA, Form 5498','W-2 box 12, IRA statements, Form 5498'],['Form 1099-R (retiros recientes)','Form 1099-R (recent distributions)'],['Form 8880','Form 8880']];
   need(r,s.contrib,'Aportes a retiro o ABLE (contribuyente)','Retirement or ABLE contributions (taxpayer)');
   claimed(r,s,'Reclamado como dependiente por otro.','Claimed as a dependent by another.');
@@ -691,13 +691,13 @@ function mkPeople(s){
 }
 function ptc(s,x){
   const r=Res('ptc');common(r,s);if(s.mkt==='y'&&s.magi==='')exclNeed(r,s);
-  r.law=[['IRC §36B','https://www.irs.gov/credits-deductions/premium-tax-credit-ptc-overview'],['Pub. 974','https://www.irs.gov/publications/p974'],['Instr. Form 8962 (2026, borrador / draft)','https://www.irs.gov/pub/irs-dft/i8962--dft.pdf'],['Federal Register: DACA y Marketplace (2025) / DACA and the Marketplace','https://www.federalregister.gov/documents/2025/06/25/2025-11606/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability'],['CMS: la exclusión de DACA sigue vigente / DACA exclusion in effect','https://www.cms.gov/files/document/columbus-kennedy-impacts.pdf'],['Sin tope de devolución / No repayment cap','https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit'],['P.L. 119-21 §§71301-71302','https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf'],['Federal Register: Premium Tax Credit (§71301), PROPUESTA / PROPOSED (91 FR 65494)','https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit']];
+  r.law=[['IRC §36B','https://www.law.cornell.edu/uscode/text/26/36B'],['IRS: Premium Tax Credit','https://www.irs.gov/credits-deductions/individuals/premium-tax-credit-ptc-overview'],['Pub. 974 (2025): no incluye los cambios de 2026 / does not include the 2026 changes','https://www.irs.gov/publications/p974'],['Form 8962 (2026)','https://www.irs.gov/pub/irs-pdf/f8962.pdf'],['Instr. Form 8962 (2026): instrucciones en borrador / draft instructions','https://www.irs.gov/pub/irs-dft/i8962--dft.pdf'],['Federal Register: DACA y Marketplace (2025) / DACA and the Marketplace','https://www.federalregister.gov/documents/2025/06/25/2025-11606/patient-protection-and-affordable-care-act-marketplace-integrity-and-affordability'],['CMS (sept. 2025): la exclusión de DACA sigue vigente / DACA exclusion in effect','https://www.cms.gov/files/document/columbus-kennedy-impacts.pdf'],['Sin tope de devolución / No repayment cap','https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit'],['P.L. 119-21 §§71301-71305','https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf'],['Federal Register: Premium Tax Credit (§71301), PROPUESTA / PROPOSED (91 FR 65494)','https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit'],['Federal Register: corrección de la propuesta del PTC, 23 dic 2026 / PTC proposal correction, Dec 23, 2026','https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction']];
   r.docs=[['Form 1095-A','Form 1095-A'],['Oferta de seguro del empleador y costo','Employer coverage offer and cost'],['Ingresos de todos en el hogar tributario','Income of everyone in the tax family'],['Form 8962','Form 8962']];
   ask(r,s.mkt,'n','Sin póliza del Marketplace.','No Marketplace policy.','¿Tuvo seguro del Marketplace?','Had Marketplace coverage?');
   if(s.mkt==='n')return done(r);
   ask(r,s.premPaid,'n','Las primas de al menos un mes deben estar pagadas antes de la fecha límite original de la declaración.','Premiums for at least one month must be paid by the original due date of the return.','¿Primas de al menos un mes pagadas a tiempo?','At least one month of premiums paid on time?');
   if(need(r,s.enr,'¿Cómo se inscribió en el plan?','How did you enroll in the plan?')){
-    if(s.enr==='inc')r.review.push(['Inscripción especial basada solo en el ingreso, sin un cambio de vida: desde 2026 esa cobertura no cuenta para el PTC (borrador de instrucciones del Form 8962). Revisa mes por mes y confirma con la versión final.','Special enrollment based only on income, with no life change: from 2026 that coverage does not count for the PTC (draft Form 8962 instructions). Check month by month and confirm with the final version.']);
+    if(s.enr==='inc')r.review.push(['Inscripción especial basada solo en el ingreso, sin un cambio de vida: desde 2026 esa cobertura no cuenta para el PTC (IRC §36B(c)(3)(A)(iii); P.L. 119-21 §71304). Revisa mes por mes. Las instrucciones del Form 8962 siguen en borrador: confirma con la versión final.','Special enrollment based only on income, with no life change: from 2026 that coverage does not count for the PTC (IRC §36B(c)(3)(A)(iii); P.L. 119-21 §71304). Check month by month. The Form 8962 instructions are still a draft: confirm with the final version.']);
     if(s.enr==='u')r.review.push(['Confirma cómo se inscribió: desde 2026 un periodo especial basado solo en el ingreso no cuenta para el PTC.','Confirm how you enrolled: from 2026 a special period based only on income does not count for the PTC.']);
   }
   /* Quién cuenta, persona por persona. */
@@ -752,7 +752,7 @@ function qssCheck(s){
   }
   ask(r,s.qssYear,'n','El hijo debe vivir contigo todo el año. Revisa si calificas para HOH.','The child must live with you all year. Check whether HOH applies.','¿El hijo vivió contigo todo el año?','Did the child live with you all year?');
   ask(r,s.qssCost,'n','Debes pagar más de la mitad del costo del hogar.','You must pay over half the cost of the home.','¿Pagaste más de la mitad del hogar?','Paid over half the cost of the home?');
-  r.law=[['Pub. 501','https://www.irs.gov/publications/p501']];
+  r.law=[['Pub. 501 (2025)','https://www.irs.gov/publications/p501']];
   return done(r);
 }
 const money0=v=>Number(v)||0;
@@ -810,7 +810,7 @@ function dataCheck(s){
     if(full&&e.eduHalf==='n')v(n[0]+'figura como estudiante de tiempo completo, pero en Educación dice menos de medio tiempo. Confirma si el tiempo completo fue en secundaria u otro programa sin título.',n[1]+'marked as a full-time student, but Education says less than half-time. Confirm whether the full-time study was high school or another non-degree program.',['aotc']);
     if(d&&d.age!==''&&num(d.age)<16)v(n[0]+'la persona elegida tiene menos de 16 años. Confirma que cursó estudios universitarios.',n[1]+'the person chosen is under 16. Confirm they attended college.',['aotc','llc']);});
   if(!r.review.length)return null;
-  r.law=[['Pub. 501','https://www.irs.gov/publications/p501'],['Instr. Form 2441 (2026)','https://www.irs.gov/instructions/i2441']];
+  r.law=[['Pub. 501 (2025)','https://www.irs.gov/publications/p501'],['Instr. Form 2441 (2026)','https://www.irs.gov/instructions/i2441']];
   return done(r);
 }
 function tinCheck(r,s){
@@ -1059,9 +1059,9 @@ const STATUS={yes:['Podrías calificar','You may qualify'],review:['Conviene rev
 const I='https://www.irs.gov/';
 const INFO={
 eitc:[['Límites ajustados por inflación. Puede requerir el nuevo Schedule 3-A.','Limits adjusted for inflation. The new Schedule 3-A may be required.'],['Tablas EITC del IRS','IRS EITC tables'],I+'credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables'],
-actc:[['La nueva regla limita esta parte reembolsable.','The new rule limits this refundable part.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit'],
-odc:[['La nueva regla no afecta a este crédito.','The new rule does not affect this credit.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit'],
-ctc:[['Desde 2026 el monto se ajusta por inflación; exige Seguro Social válido.','From 2026 the amount is indexed for inflation; a valid SSN is required.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit'],
+actc:[['La nueva regla limita esta parte reembolsable.','The new rule limits this refundable part.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents'],
+odc:[['La nueva regla no afecta a este crédito.','The new rule does not affect this credit.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents'],
+ctc:[['Desde 2026 el monto se ajusta por inflación; exige Seguro Social válido.','From 2026 the amount is indexed for inflation; a valid SSN is required.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents'],
 llc:[['Desde 2026 se exige Seguro Social válido. La nueva regla no afecta a este crédito.','From 2026 a valid SSN is required. The new rule does not affect this credit.'],['Créditos de educación del IRS','IRS education credits'],I+'credits-deductions/individuals/education-credits-aotc-and-llc'],
 aotc:[['Desde 2026 se exige Seguro Social válido. La nueva regla limita su parte reembolsable.','From 2026 a valid SSN is required. The new rule limits its refundable part.'],['Créditos de educación del IRS','IRS education credits'],I+'credits-deductions/individuals/education-credits-aotc-and-llc'],
 adopt:[['Tiene parte reembolsable desde 2025; límites ajustados para 2026.','It has a refundable part since 2025; limits adjusted for 2026.'],['Página del IRS','IRS page'],I+'credits-deductions/individuals/adoption-credit'],
